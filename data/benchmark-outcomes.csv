@@ -1,0 +1,37 @@
+benchmark,task,n_samples,path,n_clean_correct,fault_ok_pct,crashed_pct,sdc_pct
+GSM8K,Mathematical reasoning,500,W8A8,461,65.5,9.1,25.4
+GSM8K,Mathematical reasoning,500,BF16,459,48.4,9.4,42.3
+GSM8K,Mathematical reasoning,500,GPTQ-W4A16,450,48.7,8.0,43.3
+GSM8K,Mathematical reasoning,500,AWQ-W4A16,455,45.7,9.5,44.8
+MATH-500,Mathematical reasoning,500,W8A8,334,65.0,6.9,28.1
+MATH-500,Mathematical reasoning,500,BF16,319,55.8,6.6,37.6
+MATH-500,Mathematical reasoning,500,GPTQ-W4A16,325,50.8,9.2,40.0
+MATH-500,Mathematical reasoning,500,AWQ-W4A16,328,49.7,8.2,42.1
+MMLU,Knowledge,1000,W8A8,733,65.2,8.9,25.9
+MMLU,Knowledge,1000,BF16,747,46.9,7.9,45.2
+MMLU,Knowledge,1000,GPTQ-W4A16,734,47.1,8.0,44.8
+MMLU,Knowledge,1000,AWQ-W4A16,732,47.4,8.6,44.0
+MMLU-Pro,Knowledge,500,W8A8,173,66.5,7.5,26.0
+MMLU-Pro,Knowledge,500,BF16,169,49.7,7.7,42.6
+MMLU-Pro,Knowledge,500,GPTQ-W4A16,166,52.4,7.8,39.8
+MMLU-Pro,Knowledge,500,AWQ-W4A16,156,53.2,5.8,41.0
+IFEval,Instruction following,541,W8A8,121,78.5,8.3,13.2
+IFEval,Instruction following,541,BF16,121,72.7,8.3,19.0
+IFEval,Instruction following,541,GPTQ-W4A16,124,73.4,7.3,19.4
+IFEval,Instruction following,541,AWQ-W4A16,129,72.1,8.5,19.4
+HumanEval,Code generation,164,W8A8,118,63.6,36.4,0.0
+HumanEval,Code generation,164,BF16,124,45.2,54.8,0.0
+HumanEval,Code generation,164,GPTQ-W4A16,119,54.6,45.4,0.0
+HumanEval,Code generation,164,AWQ-W4A16,111,50.5,49.5,0.0
+MBPP,Code generation,500,W8A8,208,63.5,32.7,3.8
+MBPP,Code generation,500,BF16,212,52.4,47.2,0.5
+MBPP,Code generation,500,GPTQ-W4A16,212,44.3,54.7,0.9
+MBPP,Code generation,500,AWQ-W4A16,205,46.3,52.2,1.5
+BBH,Complex reasoning,500,W8A8,330,65.8,11.2,23.0
+BBH,Complex reasoning,500,BF16,330,54.8,8.2,37.0
+BBH,Complex reasoning,500,GPTQ-W4A16,324,50.0,11.4,38.6
+BBH,Complex reasoning,500,AWQ-W4A16,332,51.8,8.7,39.5
+ALL,Aggregate,4205,W8A8,2478,65.8,12.1,22.0
+ALL,Aggregate,4205,BF16,2481,51.2,13.7,35.1
+ALL,Aggregate,4205,GPTQ-W4A16,2454,50.1,14.4,35.5
+ALL,Aggregate,4205,AWQ-W4A16,2448,49.7,14.1,36.2
