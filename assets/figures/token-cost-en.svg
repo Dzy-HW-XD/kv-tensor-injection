@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="735" viewBox="0 0 1400 735" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Token consumption by outcome</title>
+<desc id="desc">W8A8 clean 125.0, fault tolerant 121.4, SDC 371.1. BF16 clean 118.8, fault tolerant 123.7, SDC 378.7. GPTQ clean 127.8, fault tolerant 130.3, SDC 392.4. AWQ clean 128.5, fault tolerant 128.8, SDC not reported.</desc>
+<rect x="0.00" y="0.00" width="1400.00" height="735.00" fill="#FBFCFA" />
+<text x="64.00" y="78.00" font-size="36" font-weight="600" fill="#162D39" text-anchor="start" >Reported SDC cases use about 3× the tokens</text>
+<text x="64.00" y="120.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >Mean generated tokens per run, as reported for the ALL token-analysis subset</text>
+<rect x="64.00" y="151.00" width="14.00" height="14.00" fill="#879B9D" rx="2"/>
+<text x="89.00" y="164.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >Clean</text>
+<rect x="271.00" y="151.00" width="14.00" height="14.00" fill="#3B7D80" rx="2"/>
+<text x="296.00" y="164.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >Fault tolerant</text>
+<rect x="478.00" y="151.00" width="14.00" height="14.00" fill="#B85D44" rx="2"/>
+<text x="503.00" y="164.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >SDC</text>
+<line x1="93" x2="1321" y1="512.00" y2="512.00" stroke="#D8E0DF"/>
+<text x="79.00" y="518.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >0</text>
+<line x1="93" x2="1321" y1="439.25" y2="439.25" stroke="#D8E0DF"/>
+<text x="79.00" y="445.25" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >100</text>
+<line x1="93" x2="1321" y1="366.50" y2="366.50" stroke="#D8E0DF"/>
+<text x="79.00" y="372.50" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >200</text>
+<line x1="93" x2="1321" y1="293.75" y2="293.75" stroke="#D8E0DF"/>
+<text x="79.00" y="299.75" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >300</text>
+<line x1="93" x2="1321" y1="221.00" y2="221.00" stroke="#D8E0DF"/>
+<text x="79.00" y="227.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >400</text>
+<text x="284.00" y="550.00" font-size="22" font-weight="400" fill="#162D39" text-anchor="middle" >W8A8</text>
+<rect x="177.00" y="421.06" width="49.00" height="90.94" fill="#879B9D" rx="2"><title>W8A8 · clean_token_mean: 125.0 tokens</title></rect>/>
+<text x="201.50" y="411.06" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >125.0</text>
+<rect x="250.00" y="423.68" width="49.00" height="88.32" fill="#3B7D80" rx="2"><title>W8A8 · fault_ok_token_mean: 121.4 tokens</title></rect>/>
+<text x="274.50" y="413.68" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >121.4</text>
+<rect x="323.00" y="242.02" width="49.00" height="269.98" fill="#B85D44" rx="2"><title>W8A8 · sdc_token_mean: 371.1 tokens</title></rect>/>
+<text x="347.50" y="232.02" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >371.1</text>
+<text x="586.00" y="550.00" font-size="22" font-weight="400" fill="#162D39" text-anchor="middle" >BF16</text>
+<rect x="479.00" y="425.57" width="49.00" height="86.43" fill="#879B9D" rx="2"><title>BF16 · clean_token_mean: 118.8 tokens</title></rect>/>
+<text x="503.50" y="415.57" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >118.8</text>
+<rect x="552.00" y="422.01" width="49.00" height="89.99" fill="#3B7D80" rx="2"><title>BF16 · fault_ok_token_mean: 123.7 tokens</title></rect>/>
+<text x="576.50" y="412.01" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >123.7</text>
+<rect x="625.00" y="236.50" width="49.00" height="275.50" fill="#B85D44" rx="2"><title>BF16 · sdc_token_mean: 378.7 tokens</title></rect>/>
+<text x="649.50" y="226.50" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >378.7</text>
+<text x="888.00" y="550.00" font-size="22" font-weight="400" fill="#162D39" text-anchor="middle" >GPTQ</text>
+<rect x="781.00" y="419.03" width="49.00" height="92.97" fill="#879B9D" rx="2"><title>GPTQ-W4A16 · clean_token_mean: 127.8 tokens</title></rect>/>
+<text x="805.50" y="409.03" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >127.8</text>
+<rect x="854.00" y="417.21" width="49.00" height="94.79" fill="#3B7D80" rx="2"><title>GPTQ-W4A16 · fault_ok_token_mean: 130.3 tokens</title></rect>/>
+<text x="878.50" y="407.21" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >130.3</text>
+<rect x="927.00" y="226.53" width="49.00" height="285.47" fill="#B85D44" rx="2"><title>GPTQ-W4A16 · sdc_token_mean: 392.4 tokens</title></rect>/>
+<text x="951.50" y="216.53" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >392.4</text>
+<text x="1190.00" y="550.00" font-size="22" font-weight="400" fill="#162D39" text-anchor="middle" >AWQ</text>
+<rect x="1083.00" y="418.52" width="49.00" height="93.48" fill="#879B9D" rx="2"><title>AWQ-W4A16 · clean_token_mean: 128.5 tokens</title></rect>/>
+<text x="1107.50" y="408.52" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >128.5</text>
+<rect x="1156.00" y="418.30" width="49.00" height="93.70" fill="#3B7D80" rx="2"><title>AWQ-W4A16 · fault_ok_token_mean: 128.8 tokens</title></rect>/>
+<text x="1180.50" y="408.30" font-size="18" font-weight="400" fill="#162D39" text-anchor="middle" >128.8</text>
+<text x="1253.00" y="478.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="middle" transform="rotate(-90 1253 478)">not reported</text>
+<rect x="64.00" y="605.00" width="1328.00" height="1.00" fill="#D8E0DF" />
+<text x="64.00" y="650.00" font-size="25" font-weight="600" fill="#162D39" text-anchor="start" >A candidate diagnostic signal — not yet a validated detector.</text>
+<text x="64.00" y="688.00" font-size="19" font-weight="400" fill="#62747B" text-anchor="start" >AWQ SDC tokens are not reported. Token-table clean counts differ from the primary outcome table; see provenance.</text>
+</svg>
