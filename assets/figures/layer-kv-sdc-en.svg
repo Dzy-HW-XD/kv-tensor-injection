@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="802" viewBox="0 0 1400 802" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">SDC by injection layer and K/V region</title>
+<desc id="desc">K injection Layer 0 SDC 9.2, 36.6, 34.8, 34.6 percent for W8A8, BF16, GPTQ, AWQ. Layer 14: 3.9, 32.8, 32.4, 31.9. Layer 27: 1.0, 26.7, 27.6, 29.8. V injection Layer 0: 45.6, 42.8, 42.0, 43.0. Layer 14: 41.0, 40.3, 41.5, 42.9. Layer 27: 31.9, 30.6, 34.3, 35.0.</desc>
+<rect x="0.00" y="0.00" width="1400.00" height="802.00" fill="#FBFCFA" />
+<text x="64.00" y="78.00" font-size="36" font-weight="600" fill="#162D39" text-anchor="start" >The W8A8 advantage is concentrated on the K side</text>
+<text x="64.00" y="120.00" font-size="21" font-weight="400" fill="#62747B" text-anchor="start" >Overall cell-level SDC after injection at Layer 0, 14, or 27 · clean-correct denominator</text>
+<rect x="65.00" y="152.00" width="14.00" height="14.00" fill="#0E615B" rx="2"/>
+<text x="90.00" y="165.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >W8A8</text>
+<rect x="287.00" y="152.00" width="14.00" height="14.00" fill="#536773" rx="2"/>
+<text x="312.00" y="165.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >BF16</text>
+<rect x="395.00" y="152.00" width="14.00" height="14.00" fill="#8FA3AF" rx="2"/>
+<text x="420.00" y="165.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >GPTQ</text>
+<rect x="560.00" y="152.00" width="14.00" height="14.00" fill="#C4CDD1" rx="2"/>
+<text x="585.00" y="165.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >AWQ</text>
+<text x="96.00" y="219.00" font-size="26" font-weight="600" fill="#0E615B" text-anchor="start" >K projection</text>
+<line x1="96" x2="662" y1="605.00" y2="605.00" stroke="#D8E0DF"/>
+<text x="82.00" y="611.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >0%</text>
+<line x1="96" x2="662" y1="533.20" y2="533.20" stroke="#D8E0DF"/>
+<text x="82.00" y="539.20" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >10%</text>
+<line x1="96" x2="662" y1="461.40" y2="461.40" stroke="#D8E0DF"/>
+<text x="82.00" y="467.40" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >20%</text>
+<line x1="96" x2="662" y1="389.60" y2="389.60" stroke="#D8E0DF"/>
+<text x="82.00" y="395.60" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >30%</text>
+<line x1="96" x2="662" y1="317.80" y2="317.80" stroke="#D8E0DF"/>
+<text x="82.00" y="323.80" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >40%</text>
+<line x1="96" x2="662" y1="246.00" y2="246.00" stroke="#D8E0DF"/>
+<text x="82.00" y="252.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >50%</text>
+<rect x="119.83" y="538.94" width="30.00" height="66.06" fill="#0E615B" rx="2"><title>Layer 0, K, W8A8: 9.2% SDC</title></rect>/>
+<text x="134.83" y="529.94" font-size="16" font-weight="400" fill="#0E615B" text-anchor="middle" >9.2</text>
+<rect x="156.83" y="342.21" width="30.00" height="262.79" fill="#536773" rx="2"><title>Layer 0, K, BF16: 36.6% SDC</title></rect>/>
+<text x="171.83" y="333.21" font-size="16" font-weight="400" fill="#536773" text-anchor="middle" >36.6</text>
+<rect x="193.83" y="355.14" width="30.00" height="249.86" fill="#8FA3AF" rx="2"><title>Layer 0, K, GPTQ-W4A16: 34.8% SDC</title></rect>/>
+<text x="208.83" y="346.14" font-size="16" font-weight="400" fill="#8FA3AF" text-anchor="middle" >34.8</text>
+<rect x="230.83" y="356.57" width="30.00" height="248.43" fill="#C4CDD1" rx="2"><title>Layer 0, K, AWQ-W4A16: 34.6% SDC</title></rect>/>
+<text x="245.83" y="347.57" font-size="16" font-weight="400" fill="#62767E" text-anchor="middle" >34.6</text>
+<text x="190.33" y="642.00" font-size="21" font-weight="400" fill="#162D39" text-anchor="middle" >Layer 0</text>
+<rect x="308.50" y="577.00" width="30.00" height="28.00" fill="#0E615B" rx="2"><title>Layer 14, K, W8A8: 3.9% SDC</title></rect>/>
+<text x="323.50" y="568.00" font-size="16" font-weight="400" fill="#0E615B" text-anchor="middle" >3.9</text>
+<rect x="345.50" y="369.50" width="30.00" height="235.50" fill="#536773" rx="2"><title>Layer 14, K, BF16: 32.8% SDC</title></rect>/>
+<text x="360.50" y="360.50" font-size="16" font-weight="400" fill="#536773" text-anchor="middle" >32.8</text>
+<rect x="382.50" y="372.37" width="30.00" height="232.63" fill="#8FA3AF" rx="2"><title>Layer 14, K, GPTQ-W4A16: 32.4% SDC</title></rect>/>
+<text x="397.50" y="363.37" font-size="16" font-weight="400" fill="#8FA3AF" text-anchor="middle" >32.4</text>
+<rect x="419.50" y="375.96" width="30.00" height="229.04" fill="#C4CDD1" rx="2"><title>Layer 14, K, AWQ-W4A16: 31.9% SDC</title></rect>/>
+<text x="434.50" y="366.96" font-size="16" font-weight="400" fill="#62767E" text-anchor="middle" >31.9</text>
+<text x="379.00" y="642.00" font-size="21" font-weight="400" fill="#162D39" text-anchor="middle" >Layer 14</text>
+<rect x="497.17" y="597.82" width="30.00" height="7.18" fill="#0E615B" rx="2"><title>Layer 27, K, W8A8: 1.0% SDC</title></rect>/>
+<text x="512.17" y="588.82" font-size="16" font-weight="400" fill="#0E615B" text-anchor="middle" >1.0</text>
+<rect x="534.17" y="413.29" width="30.00" height="191.71" fill="#536773" rx="2"><title>Layer 27, K, BF16: 26.7% SDC</title></rect>/>
+<text x="549.17" y="404.29" font-size="16" font-weight="400" fill="#536773" text-anchor="middle" >26.7</text>
+<rect x="571.17" y="406.83" width="30.00" height="198.17" fill="#8FA3AF" rx="2"><title>Layer 27, K, GPTQ-W4A16: 27.6% SDC</title></rect>/>
+<text x="586.17" y="397.83" font-size="16" font-weight="400" fill="#8FA3AF" text-anchor="middle" >27.6</text>
+<rect x="608.17" y="391.04" width="30.00" height="213.96" fill="#C4CDD1" rx="2"><title>Layer 27, K, AWQ-W4A16: 29.8% SDC</title></rect>/>
+<text x="623.17" y="382.04" font-size="16" font-weight="400" fill="#62767E" text-anchor="middle" >29.8</text>
+<text x="567.67" y="642.00" font-size="21" font-weight="400" fill="#162D39" text-anchor="middle" >Layer 27</text>
+<text x="774.00" y="219.00" font-size="26" font-weight="600" fill="#62747B" text-anchor="start" >V projection</text>
+<line x1="774" x2="1340" y1="605.00" y2="605.00" stroke="#D8E0DF"/>
+<text x="760.00" y="611.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >0%</text>
+<line x1="774" x2="1340" y1="533.20" y2="533.20" stroke="#D8E0DF"/>
+<text x="760.00" y="539.20" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >10%</text>
+<line x1="774" x2="1340" y1="461.40" y2="461.40" stroke="#D8E0DF"/>
+<text x="760.00" y="467.40" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >20%</text>
+<line x1="774" x2="1340" y1="389.60" y2="389.60" stroke="#D8E0DF"/>
+<text x="760.00" y="395.60" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >30%</text>
+<line x1="774" x2="1340" y1="317.80" y2="317.80" stroke="#D8E0DF"/>
+<text x="760.00" y="323.80" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >40%</text>
+<line x1="774" x2="1340" y1="246.00" y2="246.00" stroke="#D8E0DF"/>
+<text x="760.00" y="252.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >50%</text>
+<rect x="797.83" y="277.59" width="30.00" height="327.41" fill="#0E615B" rx="2"><title>Layer 0, V, W8A8: 45.6% SDC</title></rect>/>
+<text x="812.83" y="268.59" font-size="16" font-weight="400" fill="#0E615B" text-anchor="middle" >45.6</text>
+<rect x="834.83" y="297.70" width="30.00" height="307.30" fill="#536773" rx="2"><title>Layer 0, V, BF16: 42.8% SDC</title></rect>/>
+<text x="849.83" y="288.70" font-size="16" font-weight="400" fill="#536773" text-anchor="middle" >42.8</text>
+<rect x="871.83" y="303.44" width="30.00" height="301.56" fill="#8FA3AF" rx="2"><title>Layer 0, V, GPTQ-W4A16: 42.0% SDC</title></rect>/>
+<text x="886.83" y="294.44" font-size="16" font-weight="400" fill="#8FA3AF" text-anchor="middle" >42.0</text>
+<rect x="908.83" y="296.26" width="30.00" height="308.74" fill="#C4CDD1" rx="2"><title>Layer 0, V, AWQ-W4A16: 43.0% SDC</title></rect>/>
+<text x="923.83" y="287.26" font-size="16" font-weight="400" fill="#62767E" text-anchor="middle" >43.0</text>
+<text x="868.33" y="642.00" font-size="21" font-weight="400" fill="#162D39" text-anchor="middle" >Layer 0</text>
+<rect x="986.50" y="310.62" width="30.00" height="294.38" fill="#0E615B" rx="2"><title>Layer 14, V, W8A8: 41.0% SDC</title></rect>/>
+<text x="1001.50" y="301.62" font-size="16" font-weight="400" fill="#0E615B" text-anchor="middle" >41.0</text>
+<rect x="1023.50" y="315.65" width="30.00" height="289.35" fill="#536773" rx="2"><title>Layer 14, V, BF16: 40.3% SDC</title></rect>/>
+<text x="1038.50" y="306.65" font-size="16" font-weight="400" fill="#536773" text-anchor="middle" >40.3</text>
+<rect x="1060.50" y="307.03" width="30.00" height="297.97" fill="#8FA3AF" rx="2"><title>Layer 14, V, GPTQ-W4A16: 41.5% SDC</title></rect>/>
+<text x="1075.50" y="298.03" font-size="16" font-weight="400" fill="#8FA3AF" text-anchor="middle" >41.5</text>
+<rect x="1097.50" y="296.98" width="30.00" height="308.02" fill="#C4CDD1" rx="2"><title>Layer 14, V, AWQ-W4A16: 42.9% SDC</title></rect>/>
+<text x="1112.50" y="287.98" font-size="16" font-weight="400" fill="#62767E" text-anchor="middle" >42.9</text>
+<text x="1057.00" y="642.00" font-size="21" font-weight="400" fill="#162D39" text-anchor="middle" >Layer 14</text>
+<rect x="1175.17" y="375.96" width="30.00" height="229.04" fill="#0E615B" rx="2"><title>Layer 27, V, W8A8: 31.9% SDC</title></rect>/>
+<text x="1190.17" y="366.96" font-size="16" font-weight="400" fill="#0E615B" text-anchor="middle" >31.9</text>
+<rect x="1212.17" y="385.29" width="30.00" height="219.71" fill="#536773" rx="2"><title>Layer 27, V, BF16: 30.6% SDC</title></rect>/>
+<text x="1227.17" y="376.29" font-size="16" font-weight="400" fill="#536773" text-anchor="middle" >30.6</text>
+<rect x="1249.17" y="358.73" width="30.00" height="246.27" fill="#8FA3AF" rx="2"><title>Layer 27, V, GPTQ-W4A16: 34.3% SDC</title></rect>/>
+<text x="1264.17" y="349.73" font-size="16" font-weight="400" fill="#8FA3AF" text-anchor="middle" >34.3</text>
+<rect x="1286.17" y="353.70" width="30.00" height="251.30" fill="#C4CDD1" rx="2"><title>Layer 27, V, AWQ-W4A16: 35.0% SDC</title></rect>/>
+<text x="1301.17" y="344.70" font-size="16" font-weight="400" fill="#62767E" text-anchor="middle" >35.0</text>
+<text x="1245.67" y="642.00" font-size="21" font-weight="400" fill="#162D39" text-anchor="middle" >Layer 27</text>
+<line x1="690" x2="690" y1="210" y2="652" stroke="#D8E0DF"/>
+<text x="64.00" y="715.00" font-size="25" font-weight="600" fill="#0E615B" text-anchor="start" >At Layer 27, W8A8 reports 1.0% SDC for K injection — but 31.9% for V injection.</text>
+<text x="64.00" y="753.00" font-size="19" font-weight="400" fill="#62747B" text-anchor="start" >Deeper K cells show lower SDC for every path. Across V cells, four paths occupy a narrower 30.6–45.6% range.</text>
+</svg>
