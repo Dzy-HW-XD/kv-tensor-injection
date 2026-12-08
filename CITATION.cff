@@ -1,17 +1,1 @@
-cff-version: 1.2.0
-message: "If you use this research note or its summary figures, please cite it as below."
-title: "KV Tensor Bit-Flips in Quantized LLM Inference: A Study of K/V Fault Sensitivity Across Precision Paths"
-authors:
-  - name: "Dzy-HW-XD"
-type: report
-version: 1.0.0
-date-released: '2026-12-08'
-repository-code: 'https://github.com/Dzy-HW-XD/kv-tensor-injection'
-url: 'https://dzy-hw-xd.github.io/kv-tensor-injection/'
-keywords:
-  - silent-data-corruption
-  - fault-injection
-  - LLM-inference
-  - model-quantization
-  - KV-tensor
-  - GPU-reliability
+Y2ZmLXZlcnNpb246IDEuMi4wDQptZXNzYWdlOiAiSWYgeW91IHVzZSB0aGlzIHJlc2VhcmNoIG5vdGUgb3IgaXRzIHN1bW1hcnkgZmlndXJlcywgcGxlYXNlIGNpdGUgaXQgYXMgYmVsb3cuIg0KdGl0bGU6ICJLViBUZW5zb3IgQml0LUZsaXBzIGluIFF1YW50aXplZCBMTE0gSW5mZXJlbmNlOiBBIFN0dWR5IG9mIEsvViBGYXVsdCBTZW5zaXRpdml0eSBBY3Jvc3MgUHJlY2lzaW9uIFBhdGhzIg0KYXV0aG9yczoNCiAgLSBuYW1lOiAiRHp5LUhXLVhEIg0KdHlwZTogcmVwb3J0DQp2ZXJzaW9uOiAxLjEuMA0KZGF0ZS1yZWxlYXNlZDogJzIwMjYtMTItMDgnDQpyZXBvc2l0b3J5LWNvZGU6ICdodHRwczovL2dpdGh1Yi5jb20vRHp5LUhXLVhEL2t2LXRlbnNvci1pbmplY3Rpb24nDQp1cmw6ICdodHRwczovL2R6eS1ody14ZC5naXRodWIuaW8va3YtdGVuc29yLWluamVjdGlvbi8nDQprZXl3b3JkczoNCiAgLSBzaWxlbnQtZGF0YS1jb3JydXB0aW9uDQogIC0gZmF1bHQtaW5qZWN0aW9uDQogIC0gTExNLWluZmVyZW5jZQ0KICAtIG1vZGVsLXF1YW50aXphdGlvbg0KICAtIEtWLXRlbnNvcg0KICAtIEdQVS1yZWxpYWJpbGl0eQ0K
