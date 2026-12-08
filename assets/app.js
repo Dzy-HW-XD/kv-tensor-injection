@@ -4,11 +4,17 @@
     en: 'KV Tensor Bit-Flips in Quantized LLM Inference',
     zh: '量化大模型推理中的 KV 张量比特翻转',
   };
-  // Preserve the English long-form fragments before replacing them with Chinese.
-  // Unlike the short labels, these sections use complete HTML rather than data-en.
-  document.querySelectorAll('[data-section]').forEach((element) => {
-    element.dataset.en = element.innerHTML;
-  });
+  // Keep immutable, independent templates. A language switch never reads a
+  // section's translated DOM as its next source, and prior locale/storage
+  // state cannot determine which template is selected.
+  const originalSectionTemplates = Object.fromEntries(
+    [...document.querySelectorAll('[data-section]')].map((element, index) => {
+      const key = element.dataset.section || `section-${index}`;
+      element.dataset.section = key;
+      return [key, element.innerHTML];
+    })
+  );
+  const sections = [...document.querySelectorAll('[data-section]')];
   function setLanguage(language) {
     const lang = language === 'zh' ? 'zh' : 'en';
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
@@ -18,10 +24,11 @@
     document.querySelectorAll('[data-en-label]').forEach((element) => {
       element.setAttribute('aria-label', element.dataset[`${lang}Label`]);
     });
-    document.querySelectorAll('[data-section]').forEach((element) => {
-      element.innerHTML = lang === 'zh'
-        ? window.ARTICLE_ZH[element.dataset.section]
-        : element.dataset.en;
+    sections.forEach((element) => {
+      const template = lang === 'zh'
+        ? window.ARTICLE_ZH?.[element.dataset.section]
+        : originalSectionTemplates[element.dataset.section];
+      if (typeof template === 'string') element.innerHTML = template;
     });
     document.title = title[lang];
     const description = document.querySelector('meta[name="description"]');
