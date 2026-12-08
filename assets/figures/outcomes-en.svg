@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="794" viewBox="0 0 1400 794" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Outcome composition after K/V bit-flip injection</title>
+<desc id="desc">W8A8 fault tolerance 65.8 percent, crash 12.1 percent, SDC 22.0 percent. BF16 51.2, 13.7, 35.1. GPTQ 50.1, 14.4, 35.5. AWQ 49.7, 14.1, 36.2.</desc>
+<rect x="0.00" y="0.00" width="1400.00" height="794.00" fill="#FBFCFA" />
+<text x="64.00" y="83.00" font-size="34" font-weight="600" fill="#162D39" text-anchor="start" >Outcomes after one element × one bit flip</text>
+<text x="64.00" y="124.00" font-size="21" font-weight="400" fill="#62747B" text-anchor="start" >Pooled across eight benchmarks · each path uses its own clean-correct samples</text>
+<rect x="64.00" y="169.00" width="13.00" height="13.00" fill="#3B7D80" rx="2"/>
+<text x="89.00" y="181.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >Fault tolerant</text>
+<rect x="345.00" y="169.00" width="13.00" height="13.00" fill="#D1A05B" rx="2"/>
+<text x="370.00" y="181.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >Crashed</text>
+<rect x="626.00" y="169.00" width="13.00" height="13.00" fill="#B85D44" rx="2"/>
+<text x="651.00" y="181.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >Silent data corruption</text>
+<text x="64.00" y="271.00" font-size="26" font-weight="600" fill="#0E615B" text-anchor="start" >W8A8</text>
+<rect x="290.00" y="238.00" width="549.43" height="48.00" fill="#3B7D80" rx="2"><title>W8A8 · Fault tolerant: 65.8%</title></rect>/>
+<text x="564.71" y="270.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >65.8%</text>
+<rect x="839.43" y="238.00" width="101.03" height="48.00" fill="#D1A05B" rx="2"><title>W8A8 · Crashed: 12.1%</title></rect>/>
+<text x="889.95" y="270.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >12.1%</text>
+<rect x="940.46" y="238.00" width="183.70" height="48.00" fill="#B85D44" rx="2"><title>W8A8 · Silent data corruption: 22.0%</title></rect>/>
+<text x="1032.31" y="270.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >22.0%</text>
+<text x="1158.00" y="271.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >SDC 22.0%</text>
+<text x="64.00" y="373.00" font-size="26" font-weight="600" fill="#536773" text-anchor="start" >BF16</text>
+<rect x="290.00" y="340.00" width="427.52" height="48.00" fill="#3B7D80" rx="2"><title>BF16 · Fault tolerant: 51.2%</title></rect>/>
+<text x="503.76" y="372.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >51.2%</text>
+<rect x="717.52" y="340.00" width="114.39" height="48.00" fill="#D1A05B" rx="2"><title>BF16 · Crashed: 13.7%</title></rect>/>
+<text x="774.72" y="372.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >13.7%</text>
+<rect x="831.91" y="340.00" width="293.08" height="48.00" fill="#B85D44" rx="2"><title>BF16 · Silent data corruption: 35.1%</title></rect>/>
+<text x="978.46" y="372.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >35.1%</text>
+<text x="1158.00" y="373.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >SDC 35.1%</text>
+<text x="64.00" y="475.00" font-size="26" font-weight="600" fill="#8FA3AF" text-anchor="start" >GPTQ</text>
+<rect x="290.00" y="442.00" width="418.33" height="48.00" fill="#3B7D80" rx="2"><title>GPTQ-W4A16 · Fault tolerant: 50.1%</title></rect>/>
+<text x="499.17" y="474.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >50.1%</text>
+<rect x="708.34" y="442.00" width="120.24" height="48.00" fill="#D1A05B" rx="2"><title>GPTQ-W4A16 · Crashed: 14.4%</title></rect>/>
+<text x="768.46" y="474.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >14.4%</text>
+<rect x="828.58" y="442.00" width="296.43" height="48.00" fill="#B85D44" rx="2"><title>GPTQ-W4A16 · Silent data corruption: 35.5%</title></rect>/>
+<text x="976.79" y="474.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >35.5%</text>
+<text x="1158.00" y="475.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >SDC 35.5%</text>
+<text x="64.00" y="577.00" font-size="26" font-weight="600" fill="#C4CDD1" text-anchor="start" >AWQ</text>
+<rect x="290.00" y="544.00" width="415.00" height="48.00" fill="#3B7D80" rx="2"><title>AWQ-W4A16 · Fault tolerant: 49.7%</title></rect>/>
+<text x="497.50" y="576.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >49.7%</text>
+<rect x="705.00" y="544.00" width="117.73" height="48.00" fill="#D1A05B" rx="2"><title>AWQ-W4A16 · Crashed: 14.1%</title></rect>/>
+<text x="763.86" y="576.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >14.1%</text>
+<rect x="822.73" y="544.00" width="302.27" height="48.00" fill="#B85D44" rx="2"><title>AWQ-W4A16 · Silent data corruption: 36.2%</title></rect>/>
+<text x="973.87" y="576.00" font-size="22" font-weight="600" fill="#FFFFFF" text-anchor="middle" >36.2%</text>
+<text x="1158.00" y="577.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >SDC 36.2%</text>
+<rect x="64.00" y="660.00" width="1330.00" height="1.00" fill="#D8E0DF" />
+<text x="64.00" y="705.00" font-size="27" font-weight="600" fill="#0E615B" text-anchor="start" >W8A8: 22.0% SDC vs 35.1% for BF16 — a 13.1 pp descriptive gap.</text>
+<text x="64.00" y="744.00" font-size="19" font-weight="400" fill="#62747B" text-anchor="start" >Descriptive comparison only; confidence intervals and significance tests are not reported.</text>
+</svg>
