@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="864" viewBox="0 0 1400 864" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Overall K/V cell outcomes and layer dependence</title>
+<desc id="desc">Heatmap of all 72 reported outcome percentages for six cells, four inference paths and three outcome metrics.</desc>
+<rect x="0.00" y="0.00" width="1400.00" height="864.00" fill="#FBFCFA" />
+<text x="64.00" y="77.00" font-size="36" font-weight="600" fill="#162D39" text-anchor="start" >All six injection cells × all three outcomes</text>
+<text x="64.00" y="116.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >Overall cell-level percentages; color ranges within each metric</text>
+<text x="304.00" y="177.00" font-size="24" font-weight="600" fill="#162D39" text-anchor="start" >Fault tolerant</text>
+<text x="201.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >W8A8</text>
+<text x="295.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >BF16</text>
+<text x="389.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >GPTQ</text>
+<text x="483.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >AWQ</text>
+<text x="709.00" y="177.00" font-size="24" font-weight="600" fill="#162D39" text-anchor="start" >Crashed</text>
+<text x="606.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >W8A8</text>
+<text x="700.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >BF16</text>
+<text x="794.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >GPTQ</text>
+<text x="888.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >AWQ</text>
+<text x="1114.00" y="177.00" font-size="24" font-weight="600" fill="#162D39" text-anchor="start" >SDC</text>
+<text x="1011.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >W8A8</text>
+<text x="1105.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >BF16</text>
+<text x="1199.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >GPTQ</text>
+<text x="1293.00" y="217.00" font-size="18" font-weight="400" fill="#62747B" text-anchor="middle" >AWQ</text>
+<text x="64.00" y="291.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >0-K</text>
+<rect x="163.00" y="248.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.73" rx="3"><title>0-K, W8A8, Fault tolerant: 78.4%</title></rect>/>
+<text x="203.50" y="288.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >78.4%</text>
+<rect x="257.00" y="248.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.13" rx="3"><title>0-K, BF16, Fault tolerant: 47.4%</title></rect>/>
+<text x="297.50" y="288.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >47.4%</text>
+<rect x="351.00" y="248.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.16" rx="3"><title>0-K, GPTQ-W4A16, Fault tolerant: 48.8%</title></rect>/>
+<text x="391.50" y="288.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >48.8%</text>
+<rect x="445.00" y="248.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.19" rx="3"><title>0-K, AWQ-W4A16, Fault tolerant: 50.4%</title></rect>/>
+<text x="485.50" y="288.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >50.4%</text>
+<rect x="568.00" y="248.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.48" rx="3"><title>0-K, W8A8, Crashed: 12.3%</title></rect>/>
+<text x="608.50" y="288.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >12.3%</text>
+<rect x="662.00" y="248.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.74" rx="3"><title>0-K, BF16, Crashed: 16.0%</title></rect>/>
+<text x="702.50" y="288.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >16.0%</text>
+<rect x="756.00" y="248.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.77" rx="3"><title>0-K, GPTQ-W4A16, Crashed: 16.4%</title></rect>/>
+<text x="796.50" y="288.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >16.4%</text>
+<rect x="850.00" y="248.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.67" rx="3"><title>0-K, AWQ-W4A16, Crashed: 15.0%</title></rect>/>
+<text x="890.50" y="288.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >15.0%</text>
+<rect x="973.00" y="248.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.24" rx="3"><title>0-K, W8A8, Silent data corruption: 9.2%</title></rect>/>
+<text x="1013.50" y="288.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >9.2%</text>
+<rect x="1067.00" y="248.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.76" rx="3"><title>0-K, BF16, Silent data corruption: 36.6%</title></rect>/>
+<text x="1107.50" y="288.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >36.6%</text>
+<rect x="1161.00" y="248.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.72" rx="3"><title>0-K, GPTQ-W4A16, Silent data corruption: 34.8%</title></rect>/>
+<text x="1201.50" y="288.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >34.8%</text>
+<rect x="1255.00" y="248.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.72" rx="3"><title>0-K, AWQ-W4A16, Silent data corruption: 34.6%</title></rect>/>
+<text x="1295.50" y="288.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >34.6%</text>
+<text x="64.00" y="374.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >0-V</text>
+<rect x="163.00" y="331.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.14" rx="3"><title>0-V, W8A8, Fault tolerant: 47.6%</title></rect>/>
+<text x="203.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >47.6%</text>
+<rect x="257.00" y="331.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.17" rx="3"><title>0-V, BF16, Fault tolerant: 49.5%</title></rect>/>
+<text x="297.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >49.5%</text>
+<rect x="351.00" y="331.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.17" rx="3"><title>0-V, GPTQ-W4A16, Fault tolerant: 49.5%</title></rect>/>
+<text x="391.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >49.5%</text>
+<rect x="445.00" y="331.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.16" rx="3"><title>0-V, AWQ-W4A16, Fault tolerant: 48.6%</title></rect>/>
+<text x="485.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >48.6%</text>
+<rect x="568.00" y="331.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.08" rx="3"><title>0-V, W8A8, Crashed: 6.8%</title></rect>/>
+<text x="608.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >6.8%</text>
+<rect x="662.00" y="331.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.14" rx="3"><title>0-V, BF16, Crashed: 7.7%</title></rect>/>
+<text x="702.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >7.7%</text>
+<rect x="756.00" y="331.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.20" rx="3"><title>0-V, GPTQ-W4A16, Crashed: 8.5%</title></rect>/>
+<text x="796.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >8.5%</text>
+<rect x="850.00" y="331.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.20" rx="3"><title>0-V, AWQ-W4A16, Crashed: 8.4%</title></rect>/>
+<text x="890.50" y="371.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >8.4%</text>
+<rect x="973.00" y="331.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.93" rx="3"><title>0-V, W8A8, Silent data corruption: 45.6%</title></rect>/>
+<text x="1013.50" y="371.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >45.6%</text>
+<rect x="1067.00" y="331.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.88" rx="3"><title>0-V, BF16, Silent data corruption: 42.8%</title></rect>/>
+<text x="1107.50" y="371.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >42.8%</text>
+<rect x="1161.00" y="331.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.86" rx="3"><title>0-V, GPTQ-W4A16, Silent data corruption: 42.0%</title></rect>/>
+<text x="1201.50" y="371.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >42.0%</text>
+<rect x="1255.00" y="331.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.88" rx="3"><title>0-V, AWQ-W4A16, Silent data corruption: 43.0%</title></rect>/>
+<text x="1295.50" y="371.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >43.0%</text>
+<text x="64.00" y="457.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >14-K</text>
+<rect x="163.00" y="414.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.79" rx="3"><title>14-K, W8A8, Fault tolerant: 81.1%</title></rect>/>
+<text x="203.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >81.1%</text>
+<rect x="257.00" y="414.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.18" rx="3"><title>14-K, BF16, Fault tolerant: 49.6%</title></rect>/>
+<text x="297.50" y="454.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >49.6%</text>
+<rect x="351.00" y="414.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.19" rx="3"><title>14-K, GPTQ-W4A16, Fault tolerant: 50.1%</title></rect>/>
+<text x="391.50" y="454.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >50.1%</text>
+<rect x="445.00" y="414.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.17" rx="3"><title>14-K, AWQ-W4A16, Fault tolerant: 49.5%</title></rect>/>
+<text x="485.50" y="454.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >49.5%</text>
+<rect x="568.00" y="414.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.67" rx="3"><title>14-K, W8A8, Crashed: 15.0%</title></rect>/>
+<text x="608.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >15.0%</text>
+<rect x="662.00" y="414.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.86" rx="3"><title>14-K, BF16, Crashed: 17.6%</title></rect>/>
+<text x="702.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >17.6%</text>
+<rect x="756.00" y="414.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.85" rx="3"><title>14-K, GPTQ-W4A16, Crashed: 17.5%</title></rect>/>
+<text x="796.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >17.5%</text>
+<rect x="850.00" y="414.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.93" rx="3"><title>14-K, AWQ-W4A16, Crashed: 18.6%</title></rect>/>
+<text x="890.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >18.6%</text>
+<rect x="973.00" y="414.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.14" rx="3"><title>14-K, W8A8, Silent data corruption: 3.9%</title></rect>/>
+<text x="1013.50" y="454.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >3.9%</text>
+<rect x="1067.00" y="414.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.69" rx="3"><title>14-K, BF16, Silent data corruption: 32.8%</title></rect>/>
+<text x="1107.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >32.8%</text>
+<rect x="1161.00" y="414.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.68" rx="3"><title>14-K, GPTQ-W4A16, Silent data corruption: 32.4%</title></rect>/>
+<text x="1201.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >32.4%</text>
+<rect x="1255.00" y="414.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.67" rx="3"><title>14-K, AWQ-W4A16, Silent data corruption: 31.9%</title></rect>/>
+<text x="1295.50" y="454.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >31.9%</text>
+<text x="64.00" y="540.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >14-V</text>
+<rect x="163.00" y="497.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.12" rx="3"><title>14-V, W8A8, Fault tolerant: 46.9%</title></rect>/>
+<text x="203.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >46.9%</text>
+<rect x="257.00" y="497.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.15" rx="3"><title>14-V, BF16, Fault tolerant: 48.1%</title></rect>/>
+<text x="297.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >48.1%</text>
+<rect x="351.00" y="497.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.11" rx="3"><title>14-V, GPTQ-W4A16, Fault tolerant: 46.0%</title></rect>/>
+<text x="391.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >46.0%</text>
+<rect x="445.00" y="497.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.08" rx="3"><title>14-V, AWQ-W4A16, Fault tolerant: 44.6%</title></rect>/>
+<text x="485.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >44.6%</text>
+<rect x="568.00" y="497.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.46" rx="3"><title>14-V, W8A8, Crashed: 12.1%</title></rect>/>
+<text x="608.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >12.1%</text>
+<rect x="662.00" y="497.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.43" rx="3"><title>14-V, BF16, Crashed: 11.6%</title></rect>/>
+<text x="702.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >11.6%</text>
+<rect x="756.00" y="497.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.49" rx="3"><title>14-V, GPTQ-W4A16, Crashed: 12.5%</title></rect>/>
+<text x="796.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >12.5%</text>
+<rect x="850.00" y="497.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.49" rx="3"><title>14-V, AWQ-W4A16, Crashed: 12.5%</title></rect>/>
+<text x="890.50" y="537.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >12.5%</text>
+<rect x="973.00" y="497.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.84" rx="3"><title>14-V, W8A8, Silent data corruption: 41.0%</title></rect>/>
+<text x="1013.50" y="537.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >41.0%</text>
+<rect x="1067.00" y="497.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.83" rx="3"><title>14-V, BF16, Silent data corruption: 40.3%</title></rect>/>
+<text x="1107.50" y="537.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >40.3%</text>
+<rect x="1161.00" y="497.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.85" rx="3"><title>14-V, GPTQ-W4A16, Silent data corruption: 41.5%</title></rect>/>
+<text x="1201.50" y="537.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >41.5%</text>
+<rect x="1255.00" y="497.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.88" rx="3"><title>14-V, AWQ-W4A16, Silent data corruption: 42.9%</title></rect>/>
+<text x="1295.50" y="537.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >42.9%</text>
+<text x="64.00" y="623.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >27-K</text>
+<rect x="163.00" y="580.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.93" rx="3"><title>27-K, W8A8, Fault tolerant: 88.5%</title></rect>/>
+<text x="203.50" y="620.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >88.5%</text>
+<rect x="257.00" y="580.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.36" rx="3"><title>27-K, BF16, Fault tolerant: 59.1%</title></rect>/>
+<text x="297.50" y="620.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >59.1%</text>
+<rect x="351.00" y="580.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.33" rx="3"><title>27-K, GPTQ-W4A16, Fault tolerant: 57.5%</title></rect>/>
+<text x="391.50" y="620.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >57.5%</text>
+<rect x="445.00" y="580.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.31" rx="3"><title>27-K, AWQ-W4A16, Fault tolerant: 56.3%</title></rect>/>
+<text x="485.50" y="620.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >56.3%</text>
+<rect x="568.00" y="580.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.35" rx="3"><title>27-K, W8A8, Crashed: 10.5%</title></rect>/>
+<text x="608.50" y="620.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >10.5%</text>
+<rect x="662.00" y="580.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.61" rx="3"><title>27-K, BF16, Crashed: 14.2%</title></rect>/>
+<text x="702.50" y="620.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >14.2%</text>
+<rect x="756.00" y="580.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.66" rx="3"><title>27-K, GPTQ-W4A16, Crashed: 14.9%</title></rect>/>
+<text x="796.50" y="620.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >14.9%</text>
+<rect x="850.00" y="580.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.59" rx="3"><title>27-K, AWQ-W4A16, Crashed: 13.9%</title></rect>/>
+<text x="890.50" y="620.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >13.9%</text>
+<rect x="973.00" y="580.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.08" rx="3"><title>27-K, W8A8, Silent data corruption: 1.0%</title></rect>/>
+<text x="1013.50" y="620.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >1.0%</text>
+<rect x="1067.00" y="580.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.57" rx="3"><title>27-K, BF16, Silent data corruption: 26.7%</title></rect>/>
+<text x="1107.50" y="620.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >26.7%</text>
+<rect x="1161.00" y="580.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.59" rx="3"><title>27-K, GPTQ-W4A16, Silent data corruption: 27.6%</title></rect>/>
+<text x="1201.50" y="620.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >27.6%</text>
+<rect x="1255.00" y="580.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.63" rx="3"><title>27-K, AWQ-W4A16, Silent data corruption: 29.8%</title></rect>/>
+<text x="1295.50" y="620.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >29.8%</text>
+<text x="64.00" y="706.00" font-size="22" font-weight="600" fill="#162D39" text-anchor="start" >27-V</text>
+<rect x="163.00" y="663.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.22" rx="3"><title>27-V, W8A8, Fault tolerant: 51.8%</title></rect>/>
+<text x="203.50" y="703.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >51.8%</text>
+<rect x="257.00" y="663.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.26" rx="3"><title>27-V, BF16, Fault tolerant: 53.7%</title></rect>/>
+<text x="297.50" y="703.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >53.7%</text>
+<rect x="351.00" y="663.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.16" rx="3"><title>27-V, GPTQ-W4A16, Fault tolerant: 48.6%</title></rect>/>
+<text x="391.50" y="703.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >48.6%</text>
+<rect x="445.00" y="663.00" width="81.00" height="64.00" fill="#3B7D80" opacity="0.16" rx="3"><title>27-V, AWQ-W4A16, Fault tolerant: 48.9%</title></rect>/>
+<text x="485.50" y="703.00" font-size="19" font-weight="500" fill="#162D39" text-anchor="middle" >48.9%</text>
+<rect x="568.00" y="663.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.76" rx="3"><title>27-V, W8A8, Crashed: 16.3%</title></rect>/>
+<text x="608.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >16.3%</text>
+<rect x="662.00" y="663.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.72" rx="3"><title>27-V, BF16, Crashed: 15.7%</title></rect>/>
+<text x="702.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >15.7%</text>
+<rect x="756.00" y="663.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.81" rx="3"><title>27-V, GPTQ-W4A16, Crashed: 17.0%</title></rect>/>
+<text x="796.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >17.0%</text>
+<rect x="850.00" y="663.00" width="81.00" height="64.00" fill="#D1A05B" opacity="0.75" rx="3"><title>27-V, AWQ-W4A16, Crashed: 16.1%</title></rect>/>
+<text x="890.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >16.1%</text>
+<rect x="973.00" y="663.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.67" rx="3"><title>27-V, W8A8, Silent data corruption: 31.9%</title></rect>/>
+<text x="1013.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >31.9%</text>
+<rect x="1067.00" y="663.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.64" rx="3"><title>27-V, BF16, Silent data corruption: 30.6%</title></rect>/>
+<text x="1107.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >30.6%</text>
+<rect x="1161.00" y="663.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.71" rx="3"><title>27-V, GPTQ-W4A16, Silent data corruption: 34.3%</title></rect>/>
+<text x="1201.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >34.3%</text>
+<rect x="1255.00" y="663.00" width="81.00" height="64.00" fill="#B85D44" opacity="0.73" rx="3"><title>27-V, AWQ-W4A16, Silent data corruption: 35.0%</title></rect>/>
+<text x="1295.50" y="703.00" font-size="19" font-weight="500" fill="#FFFFFF" text-anchor="middle" >35.0%</text>
+<rect x="64.00" y="779.00" width="1328.00" height="1.00" fill="#D8E0DF" />
+<text x="64.00" y="820.00" font-size="19" font-weight="400" fill="#62747B" text-anchor="start" >Cell-level denominators are not reported in the source. These are summary rates, not raw trial counts.</text>
+</svg>
