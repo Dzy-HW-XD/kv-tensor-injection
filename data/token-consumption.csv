@@ -1,0 +1,5 @@
+path,n_clean,n_fault_ok,n_sdc,clean_token_mean,fault_ok_token_mean,sdc_token_mean
+W8A8,2177,1631,546,125.0,121.4,371.1
+BF16,2140,1270,870,118.8,123.7,378.7
+GPTQ-W4A16,2100,1229,871,127.8,130.3,392.4
+AWQ-W4A16,2104,1217,887,128.5,128.8,
