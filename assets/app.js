@@ -4,6 +4,11 @@
     en: 'KV Tensor Bit-Flips in Quantized LLM Inference',
     zh: '量化大模型推理中的 KV 张量比特翻转',
   };
+  // Preserve the English long-form fragments before replacing them with Chinese.
+  // Unlike the short labels, these sections use complete HTML rather than data-en.
+  document.querySelectorAll('[data-section]').forEach((element) => {
+    element.dataset.en = element.innerHTML;
+  });
   function setLanguage(language) {
     const lang = language === 'zh' ? 'zh' : 'en';
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
@@ -14,9 +19,9 @@
       element.setAttribute('aria-label', element.dataset[`${lang}Label`]);
     });
     document.querySelectorAll('[data-section]').forEach((element) => {
-      if (window.ARTICLE_ZH && lang === 'zh') {
-        element.innerHTML = window.ARTICLE_ZH[element.dataset.section];
-      }
+      element.innerHTML = lang === 'zh'
+        ? window.ARTICLE_ZH[element.dataset.section]
+        : element.dataset.en;
     });
     document.title = title[lang];
     const description = document.querySelector('meta[name="description"]');
