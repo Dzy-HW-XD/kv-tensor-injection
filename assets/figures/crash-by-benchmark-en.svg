@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="780" viewBox="0 0 1400 780" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Observable crashes by benchmark</title>
+<desc id="desc">Observable crashes in percent for eight benchmarks and four inference paths, transcribed from slide 11.</desc>
+<rect x="0.00" y="0.00" width="1400.00" height="780.00" fill="#FBFCFA" />
+<text x="64.00" y="78.00" font-size="36" font-weight="600" fill="#162D39" text-anchor="start" >Observable crashes by benchmark</text>
+<text x="64.00" y="117.00" font-size="21" font-weight="400" fill="#62747B" text-anchor="start" >Share of samples correct without injection · percentages, not absolute risk over all prompts</text>
+<rect x="65.00" y="148.00" width="14.00" height="14.00" fill="#0E615B" rx="2"/>
+<text x="90.00" y="161.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >W8A8</text>
+<rect x="287.00" y="148.00" width="14.00" height="14.00" fill="#536773" rx="2"/>
+<text x="312.00" y="161.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >BF16</text>
+<rect x="395.00" y="148.00" width="14.00" height="14.00" fill="#8FA3AF" rx="2"/>
+<text x="420.00" y="161.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >GPTQ</text>
+<rect x="560.00" y="148.00" width="14.00" height="14.00" fill="#C4CDD1" rx="2"/>
+<text x="585.00" y="161.00" font-size="20" font-weight="400" fill="#62747B" text-anchor="start" >AWQ</text>
+<line x1="92" x2="1336" y1="592.00" y2="592.00" stroke="#D8E0DF"/>
+<text x="78.00" y="598.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >0%</text>
+<line x1="92" x2="1336" y1="525.67" y2="525.67" stroke="#D8E0DF"/>
+<text x="78.00" y="531.67" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >10%</text>
+<line x1="92" x2="1336" y1="459.33" y2="459.33" stroke="#D8E0DF"/>
+<text x="78.00" y="465.33" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >20%</text>
+<line x1="92" x2="1336" y1="393.00" y2="393.00" stroke="#D8E0DF"/>
+<text x="78.00" y="399.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >30%</text>
+<line x1="92" x2="1336" y1="326.67" y2="326.67" stroke="#D8E0DF"/>
+<text x="78.00" y="332.67" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >40%</text>
+<line x1="92" x2="1336" y1="260.33" y2="260.33" stroke="#D8E0DF"/>
+<text x="78.00" y="266.33" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >50%</text>
+<line x1="92" x2="1336" y1="194.00" y2="194.00" stroke="#D8E0DF"/>
+<text x="78.00" y="200.00" font-size="17" font-weight="400" fill="#62747B" text-anchor="end" >60%</text>
+<rect x="103.25" y="531.64" width="28.00" height="60.36" fill="#0E615B" rx="2"><title>GSM8K · W8A8: 9.1%</title></rect>/>
+<text x="117.25" y="523.64" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >9.1</text>
+<rect x="138.25" y="529.65" width="28.00" height="62.35" fill="#536773" rx="2"><title>GSM8K · BF16: 9.4%</title></rect>/>
+<text x="152.25" y="521.65" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >9.4</text>
+<rect x="173.25" y="538.93" width="28.00" height="53.07" fill="#8FA3AF" rx="2"><title>GSM8K · GPTQ-W4A16: 8.0%</title></rect>/>
+<text x="187.25" y="530.93" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >8.0</text>
+<rect x="208.25" y="528.98" width="28.00" height="63.02" fill="#C4CDD1" rx="2"><title>GSM8K · AWQ-W4A16: 9.5%</title></rect>/>
+<text x="222.25" y="520.98" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >9.5</text>
+<text x="169.75" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >GSM8K</text>
+<rect x="258.75" y="546.23" width="28.00" height="45.77" fill="#0E615B" rx="2"><title>MATH-500 · W8A8: 6.9%</title></rect>/>
+<text x="272.75" y="538.23" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >6.9</text>
+<rect x="293.75" y="548.22" width="28.00" height="43.78" fill="#536773" rx="2"><title>MATH-500 · BF16: 6.6%</title></rect>/>
+<text x="307.75" y="540.22" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >6.6</text>
+<rect x="328.75" y="530.97" width="28.00" height="61.03" fill="#8FA3AF" rx="2"><title>MATH-500 · GPTQ-W4A16: 9.2%</title></rect>/>
+<text x="342.75" y="522.97" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >9.2</text>
+<rect x="363.75" y="537.61" width="28.00" height="54.39" fill="#C4CDD1" rx="2"><title>MATH-500 · AWQ-W4A16: 8.2%</title></rect>/>
+<text x="377.75" y="529.61" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >8.2</text>
+<text x="325.25" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >MATH-500</text>
+<rect x="414.25" y="532.96" width="28.00" height="59.04" fill="#0E615B" rx="2"><title>MMLU · W8A8: 8.9%</title></rect>/>
+<text x="428.25" y="524.96" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >8.9</text>
+<rect x="449.25" y="539.60" width="28.00" height="52.40" fill="#536773" rx="2"><title>MMLU · BF16: 7.9%</title></rect>/>
+<text x="463.25" y="531.60" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >7.9</text>
+<rect x="484.25" y="538.93" width="28.00" height="53.07" fill="#8FA3AF" rx="2"><title>MMLU · GPTQ-W4A16: 8.0%</title></rect>/>
+<text x="498.25" y="530.93" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >8.0</text>
+<rect x="519.25" y="534.95" width="28.00" height="57.05" fill="#C4CDD1" rx="2"><title>MMLU · AWQ-W4A16: 8.6%</title></rect>/>
+<text x="533.25" y="526.95" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >8.6</text>
+<text x="480.75" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >MMLU</text>
+<rect x="569.75" y="542.25" width="28.00" height="49.75" fill="#0E615B" rx="2"><title>MMLU-Pro · W8A8: 7.5%</title></rect>/>
+<text x="583.75" y="534.25" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >7.5</text>
+<rect x="604.75" y="540.92" width="28.00" height="51.08" fill="#536773" rx="2"><title>MMLU-Pro · BF16: 7.7%</title></rect>/>
+<text x="618.75" y="532.92" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >7.7</text>
+<rect x="639.75" y="540.26" width="28.00" height="51.74" fill="#8FA3AF" rx="2"><title>MMLU-Pro · GPTQ-W4A16: 7.8%</title></rect>/>
+<text x="653.75" y="532.26" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >7.8</text>
+<rect x="674.75" y="553.53" width="28.00" height="38.47" fill="#C4CDD1" rx="2"><title>MMLU-Pro · AWQ-W4A16: 5.8%</title></rect>/>
+<text x="688.75" y="545.53" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >5.8</text>
+<text x="636.25" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >MMLU-Pro</text>
+<rect x="725.25" y="536.94" width="28.00" height="55.06" fill="#0E615B" rx="2"><title>IFEval · W8A8: 8.3%</title></rect>/>
+<text x="739.25" y="528.94" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >8.3</text>
+<rect x="760.25" y="536.94" width="28.00" height="55.06" fill="#536773" rx="2"><title>IFEval · BF16: 8.3%</title></rect>/>
+<text x="774.25" y="528.94" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >8.3</text>
+<rect x="795.25" y="543.58" width="28.00" height="48.42" fill="#8FA3AF" rx="2"><title>IFEval · GPTQ-W4A16: 7.3%</title></rect>/>
+<text x="809.25" y="535.58" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >7.3</text>
+<rect x="830.25" y="535.62" width="28.00" height="56.38" fill="#C4CDD1" rx="2"><title>IFEval · AWQ-W4A16: 8.5%</title></rect>/>
+<text x="844.25" y="527.62" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >8.5</text>
+<text x="791.75" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >IFEval</text>
+<rect x="872.50" y="194.00" width="148.50" height="398.00" fill="#F0F1EB" opacity="0.8"/>
+<rect x="880.75" y="350.55" width="28.00" height="241.45" fill="#0E615B" rx="2"><title>HumanEval · W8A8: 36.4%</title></rect>/>
+<text x="894.75" y="342.55" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >36.4</text>
+<rect x="915.75" y="228.49" width="28.00" height="363.51" fill="#536773" rx="2"><title>HumanEval · BF16: 54.8%</title></rect>/>
+<text x="929.75" y="220.49" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >54.8</text>
+<rect x="950.75" y="290.85" width="28.00" height="301.15" fill="#8FA3AF" rx="2"><title>HumanEval · GPTQ-W4A16: 45.4%</title></rect>/>
+<text x="964.75" y="282.85" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >45.4</text>
+<rect x="985.75" y="263.65" width="28.00" height="328.35" fill="#C4CDD1" rx="2"><title>HumanEval · AWQ-W4A16: 49.5%</title></rect>/>
+<text x="999.75" y="255.65" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >49.5</text>
+<text x="947.25" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >HumanEval</text>
+<rect x="1028.00" y="194.00" width="148.50" height="398.00" fill="#F0F1EB" opacity="0.8"/>
+<rect x="1036.25" y="375.09" width="28.00" height="216.91" fill="#0E615B" rx="2"><title>MBPP · W8A8: 32.7%</title></rect>/>
+<text x="1050.25" y="367.09" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >32.7</text>
+<rect x="1071.25" y="278.91" width="28.00" height="313.09" fill="#536773" rx="2"><title>MBPP · BF16: 47.2%</title></rect>/>
+<text x="1085.25" y="270.91" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >47.2</text>
+<rect x="1106.25" y="229.16" width="28.00" height="362.84" fill="#8FA3AF" rx="2"><title>MBPP · GPTQ-W4A16: 54.7%</title></rect>/>
+<text x="1120.25" y="221.16" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >54.7</text>
+<rect x="1141.25" y="245.74" width="28.00" height="346.26" fill="#C4CDD1" rx="2"><title>MBPP · AWQ-W4A16: 52.2%</title></rect>/>
+<text x="1155.25" y="237.74" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >52.2</text>
+<text x="1102.75" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >MBPP</text>
+<rect x="1191.75" y="517.71" width="28.00" height="74.29" fill="#0E615B" rx="2"><title>BBH · W8A8: 11.2%</title></rect>/>
+<text x="1205.75" y="509.71" font-size="14" font-weight="400" fill="#0E615B" text-anchor="middle" >11.2</text>
+<rect x="1226.75" y="537.61" width="28.00" height="54.39" fill="#536773" rx="2"><title>BBH · BF16: 8.2%</title></rect>/>
+<text x="1240.75" y="529.61" font-size="14" font-weight="400" fill="#536773" text-anchor="middle" >8.2</text>
+<rect x="1261.75" y="516.38" width="28.00" height="75.62" fill="#8FA3AF" rx="2"><title>BBH · GPTQ-W4A16: 11.4%</title></rect>/>
+<text x="1275.75" y="508.38" font-size="14" font-weight="400" fill="#8FA3AF" text-anchor="middle" >11.4</text>
+<rect x="1296.75" y="534.29" width="28.00" height="57.71" fill="#C4CDD1" rx="2"><title>BBH · AWQ-W4A16: 8.7%</title></rect>/>
+<text x="1310.75" y="526.29" font-size="14" font-weight="400" fill="#62767E" text-anchor="middle" >8.7</text>
+<text x="1258.25" y="628.00" font-size="20" font-weight="400" fill="#162D39" text-anchor="middle" >BBH</text>
+<line x1="92" x2="1336" y1="592" y2="592" stroke="#162D39"/>
+<text x="64.00" y="695.00" font-size="25" font-weight="600" fill="#162D39" text-anchor="start" >Code generation is the outlier: failures are mostly visible crashes; observed SDC is rare.</text>
+<text x="64.00" y="733.00" font-size="19" font-weight="400" fill="#62747B" text-anchor="start" >HumanEval and MBPP have a distinct failure profile. Zero observed SDC is not evidence of zero underlying risk.</text>
+</svg>
