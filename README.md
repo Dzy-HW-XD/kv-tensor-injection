@@ -1,1 +1,93 @@
-IyBLViBUZW5zb3IgQml0LUZsaXBzIGluIFF1YW50aXplZCBMTE0gSW5mZXJlbmNlDQoNCj4gU2lsZW50IGRhdGEgY29ycnVwdGlvbiwgdGFzay1kZXBlbmRlbnQgZmFpbHVyZSBtb2RlcywgYW5kIHRoZSBLL1YgYXN5bW1ldHJ5IG9mIHBvc3QtR0VNTSBmYXVsdCBpbmplY3Rpb24uDQoNCioqUmVhZCB0aGUgYmlsaW5ndWFsIHJlc2VhcmNoIHBvc3Q6KiogaHR0cHM6Ly9kenktaHcteGQuZ2l0aHViLmlvL2t2LXRlbnNvci1pbmplY3Rpb24vICANCioq5Lit5paH6ZiF6K+777yaKiogaHR0cHM6Ly9kenktaHcteGQuZ2l0aHViLmlvL2t2LXRlbnNvci1pbmplY3Rpb24vP2xhbmc9emgNCioqRG93bmxvYWQgb3JpZ2luYWwgRXhjZWwgd29ya2Jvb2s6KiogW2BkYXRhL3RhYmxlMS54bHN4YF0oZGF0YS90YWJsZTEueGxzeCkgwrcgW0ZpZWxkIGd1aWRlIC8g5a2X5q615LiO5Y+j5b6E6K+05piOXShkYXRhL1RBQkxFMS5tZCkNCg0KVGhpcyBpcyBhIGN1cmF0ZWQgYWNhZGVtaWMgcHJlc2VudGF0aW9uIG9mIHRoZSBhdXRob3IncyAyNC1zbGlkZSBzdHVkeSwgaW5jbHVkaW5nIHNwZWFrZXIgbm90ZXPigJRub3QgYSBjbGFpbSB0byByZWxlYXNlIHRoZSByYXcgZXhwZXJpbWVudGFsIHN5c3RlbS4gVGhlIHBvc3QgZGVmYXVsdHMgdG8gRW5nbGlzaCBhbmQgc3VwcG9ydHMgYW4gaW5zdGFudCBDaGluZXNlIHRvZ2dsZSB3aXRob3V0IGV4dGVybmFsIGRlcGVuZGVuY2llcy4NCg0KfCBNYWluIGZpbmRpbmcgfCBXOEE4IHwgQkYxNiB8IEdQVFEtVzRBMTYgfCBBV1EtVzRBMTYgfA0KfC0tLXwtLS06fC0tLTp8LS0tOnwtLS06fA0KfCBGYXVsdCB0b2xlcmFudCAoJSkgfCAqKjY1LjgqKiB8IDUxLjIgfCA1MC4xIHwgNDkuNyB8DQp8IENyYXNoZWQgKCUpIHwgMTIuMSB8IDEzLjcgfCAxNC40IHwgMTQuMSB8DQp8IFNpbGVudCBkYXRhIGNvcnJ1cHRpb24gKCUpIHwgKioyMi4wKiogfCAzNS4xIHwgMzUuNSB8IDM2LjIgfA0KDQpQZXJjZW50YWdlcyBhcmUgY29uZGl0aW9uYWwgb24gKiplYWNoIHBhdGgncyBvd24gY2xlYW4tY29ycmVjdCBzYW1wbGVzKiouIFRoZXkgYXJlIG5vdCBjYWxjdWxhdGVkIG92ZXIgYWxsIDQsMjA1IHByb21wdHMuIFRoZSAxMy4xIHBlcmNlbnRhZ2UtcG9pbnQgU0RDIGdhcCBhZ2FpbnN0IEJGMTYgaXMgZGVzY3JpcHRpdmU7IG5vIHN0YXRpc3RpY2FsIHRlc3QgaXMgcmVwb3J0ZWQuDQoNCiFbT3V0Y29tZSBjb21wb3NpdGlvbiBhZnRlciBmYXVsdCBpbmplY3Rpb25dKGFzc2V0cy9maWd1cmVzL291dGNvbWVzLWVuLnN2ZykNCg0KIyMgU3R1ZHkgZGVzaWduDQoNCi0gKipCYXNlIG1vZGVsOioqIFF3ZW4yLjUtN0ItSW5zdHJ1Y3QsIDI4IGRlY29kZXIgbGF5ZXJzOyBHUUEgKDI4IFEgaGVhZHMsIDQgS1YgaGVhZHMpLCBoaWRkZW4gc2l6ZSAzNTg0LCBkZW5zZSBTd2lHTFUgTUxQLg0KLSAqKlNlcnZpbmc6KiogdkxMTSAwLjguNCBWMCwgVFA9MSwgZWFnZXIgZXhlY3V0aW9uLCBncmVlZHkgZGVjb2RpbmcsIHRlbXBlcmF0dXJlIDAsIG1heGltdW0gbW9kZWwgbGVuZ3RoIDIwNDguDQotICoqUGF0aHM6KiogQkYxNiAvIFc4QTggLyBHUFRRLVc0QTE2IC8gQVdRLVc0QTE2Lg0KLSAqKkV2YWx1YXRpb246KiogR1NNOEssIE1BVEgtNTAwLCBNTUxVLCBNTUxVLVBybywgSUZFdmFsLCBIdW1hbkV2YWwsIE1CUFAsIEJCSCDigJQgNCwyMDUgc2FtcGxlcyBwZXIgcGF0aC4NCi0gKipJbmplY3Rpb246KiogYWZ0ZXIgdGhlIGZ1c2VkIFFLViBHRU1NIHJldHVybnMgdG8gQkYxNiwgc2VsZWN0IHRoZSBLL1Ygc3VibWF0cml4IGFuZCBmbGlwIG9uZSBiaXQgKGJpdCAxNCBvciAxMykgaW4gb25lIGVsZW1lbnQgcGVyIHJ1bi4NCi0gKipDZWxsczoqKiBMYXllciAwIC8gMTQgLyAyNyDDlyBLIC8gViwgYmFsYW5jZWQgYnkgcm90YXRpb24gYWNyb3NzIHNhbXBsZXMuIFJhbmRvbSBzZWVkIDIwMjY7IGByYW5kb20uUmFuZG9tKDIwMjYgKyBpbmRleCDDlyAxMDA5KWAuIE5vIE5WQml0RkkuDQotICoqQ2xhc3NpZmljYXRpb246KiogYGZhdWx0X29rYCAoc3RpbGwgY29ycmVjdCksIGBjcmFzaGVkYCAob2JzZXJ2YWJsZSBmYWlsdXJlKSwgb3IgYFNEQ2AgKG5vIGNyYXNoIGJ1dCB0aGUgcHJldmlvdXNseSBjb3JyZWN0IG91dHB1dCBiZWNvbWVzIHdyb25nKS4NCg0KIyMgS2V5IG9ic2VydmF0aW9ucw0KDQoxLiBXOEE4IGhhcyB0aGUgbG93ZXN0IHBvb2xlZCBjb25kaXRpb25hbCBTREMgYW5kIGhpZ2hlc3QgZmF1bHQgdG9sZXJhbmNlIGluIHRoaXMgY29uZmlndXJhdGlvbi4NCjIuIFRoZSBhZHZhbnRhZ2UgaXMgY29uY2VudHJhdGVkIG9uIEsgcHJvamVjdGlvbi4gQXQgTGF5ZXIgMjcsIFc4QTggcmVwb3J0cyAxLjAlIFNEQyBhZnRlciBLIGluamVjdGlvbiBidXQgMzEuOSUgYWZ0ZXIgViBpbmplY3Rpb24uDQozLiBUaGUgVzRBMTYgcGF0aHMgZG8gbm90IHNob3cgYSBkaXNjZXJuaWJsZSByb2J1c3RuZXNzIGltcHJvdmVtZW50IHJlbGF0aXZlIHRvIEJGMTYgYXQgdGhpcyBwb3N0LUdFTU0gaW5qZWN0aW9uIHBvaW50LiBUaGlzIGV4cGVyaW1lbnQgZG9lcyAqKm5vdCoqIHRlc3QgcGFja2VkLXdlaWdodC9zdG9yYWdlIGZhdWx0cy4NCjQuIENvZGUtZ2VuZXJhdGlvbiBmYWlsdXJlcyBvY2N1ciBtb3N0bHkgYXMgdmlzaWJsZSBjcmFzaGVzOiBIdW1hbkV2YWwgcmVwb3J0cyAzNi404oCTNTQuOCUgY3Jhc2hlcyBhbmQgMC4wJSBvYnNlcnZlZCBTREM7IE1CUFAgcmVwb3J0cyAzMi434oCTNTQuNyUgY3Jhc2hlcyBhbmQgMC414oCTMy44JSBTREMuDQo1LiBGb3IgdGhlIHRocmVlIHBhdGhzIHdpdGggcmVwb3J0ZWQgU0RDIHRva2VuIG1lYW5zLCB0aG9zZSBtZWFucyBhcmUgYXBwcm94aW1hdGVseSB0aHJlZSB0aW1lcyB0aGVpciBjbGVhbiBtZWFucyAoMzcxLjHigJMzOTIuNCB2cyAxMTguOOKAkzEyNy44IHRva2VucykuIFRoaXMgaXMgYSBjYW5kaWRhdGUgZGlhZ25vc3RpYyBmZWF0dXJlLCBub3QgYSB2YWxpZGF0ZWQgZGV0ZWN0b3IuIEFXUSBTREMgbWVhbiBpcyBtaXNzaW5nLg0KDQpUaGUgc291cmNlIGhhcyBhbiBGUDE2L0JGMTYgaW5jb25zaXN0ZW5jeSBpbiB0aGUgbmFycmF0aXZlIGRlc2NyaXB0aW9uIG9mIFc0QTE2IGFjdGl2YXRpb25zLiBUaGUgcG9zdCByZXBvcnRzIG9ubHkgaXRzIGNvbW1vbiBCRjE2IHJ1bnRpbWUvTWFybGluIEJGMTYgSE1NQS9GUDMyIGFjY3VtdWxhdGlvbiBldmlkZW5jZSBhbmQgZG9lcyBub3QgaW5mZXIgdGhlIHVuc3BlY2lmaWVkIGFjdGl2YXRpb24gcHJlY2lzaW9uLg0KDQojIyBEYXRhIGFuZCBmaWd1cmVzDQoNCi0gKipbT3JpZ2luYWwgYHRhYmxlMS54bHN4YCB3b3JrYm9va10oZGF0YS90YWJsZTEueGxzeCkqKjogc3VwcGxpZWQgc291cmNlIHNwcmVhZHNoZWV0LCBjb3BpZWQgYnl0ZS1mb3ItYnl0ZS4gVHdvIHNoZWV0cywgMiw0NzAgcG9wdWxhdGVkIGNlbGxzLCAxNjMgZm9ybXVsYXMgYW5kIG5pbmUgZW1iZWRkZWQgaW1hZ2VzLiBTZWUgdGhlIFtmaWVsZCBndWlkZSwgY2FsY3VsYXRpb24tc2NvcGUgbm90ZXMgYW5kIFNIQS0yNTYgaW50ZWdyaXR5IGNoZWNrXShkYXRhL1RBQkxFMS5tZCkuIFRoaXMgd29ya2Jvb2sgaXMgbm90IGEgbm9ybWFsaXplZCBwZXItcnVuIGV2ZW50IGxvZy4NCi0gW2BkYXRhL3RhYmxlMS1tYW5pZmVzdC5qc29uYF0oZGF0YS90YWJsZTEtbWFuaWZlc3QuanNvbik6IHNoZWV0IGludmVudG9yeSwgZm9ybXVsYSBjb3VudCBhbmQgc291cmNlLWZpbGUgY2hlY2tzdW0uDQotIFtgZGF0YS9iZW5jaG1hcmstb3V0Y29tZXMuY3N2YF0oZGF0YS9iZW5jaG1hcmstb3V0Y29tZXMuY3N2KTogY2xlYW4gZGVub21pbmF0b3JzIGFuZCBhbGwgdGhyZWUgb3V0Y29tZXMgZm9yIGVhY2ggYmVuY2htYXJrL3BhdGguDQotIFtgZGF0YS9jZWxsLW91dGNvbWVzLmNzdmBdKGRhdGEvY2VsbC1vdXRjb21lcy5jc3YpOiA2NDggbG9uZy1mb3JtYXQgcm93cywgY292ZXJpbmcgT3ZlcmFsbCBhbmQgZWlnaHQgdGFza3Mgw5cgc2l4IGNlbGxzIMOXIGZvdXIgcGF0aHMgw5cgdGhyZWUgbWV0cmljcy4NCi0gW2BkYXRhL3Rva2VuLWNvbnN1bXB0aW9uLmNzdmBdKGRhdGEvdG9rZW4tY29uc3VtcHRpb24uY3N2KTogdG9rZW4gbWVhbnMgYW5kIGNvdW50cyBmcm9tIHRoZSBzZXBhcmF0ZWx5IHJlcG9ydGVkIHRva2VuIGFuYWx5c2lzLiBUaGUgbWlzc2luZyBBV1EgU0RDIHZhbHVlIGlzIGRlbGliZXJhdGVseSBlbXB0eS4NCi0gW2BkYXRhL1BST1ZFTkFOQ0UubWRgXShkYXRhL1BST1ZFTkFOQ0UubWQpOiBmdWxsIHByb3ZlbmFuY2UsIGRlZmluaXRpb25zIGFuZCBjYXZlYXRzLg0KLSBbYGFzc2V0cy9maWd1cmVzL2BdKGFzc2V0cy9maWd1cmVzLyk6IHNldmVuIGFjY2Vzc2libGUsIGVkaXRhYmxlIEVuZ2xpc2ggU1ZHIGZpZ3VyZXMsIGRyYXduIGRpcmVjdGx5IGZyb20gdHJhbnNjcmliZWQgdmFsdWVzLg0KLSBbYHNsaWRlcy9gXShzbGlkZXMvKTogb3JpZ2luYWwgc291cmNlIHByZXNlbnRhdGlvbiBhbmQgYSBQREYgY29weSBmb3IgY29udmVuaWVudCByZWFkaW5nLg0KLSBbYGluZGV4Lmh0bWxgXShpbmRleC5odG1sKTogdGhlIGJpbGluZ3VhbCBzdGF0aWMgR2l0SHViIFBhZ2VzIHBvc3QuDQoNCkl0IGlzIGltcG9ydGFudCBub3QgdG8gY29uZmxhdGUgdGhlIHNvdXJjZSB3b3JrYm9vayB3aXRoIHRoZSBwcmVzZW50YXRpb24gc3VtbWFyeS4gVGhlIHdvcmtib29rJ3MgYEExYCBleHBsaWNpdGx5IHdhcm5zIHRoYXQgc29tZSBmYXVsdF9vayAvIGNyYXNoZWQgY2xhc3NlcyBpbmNsdWRlIG9yaWdpbmFsbHkgbm9uLWNsZWFuIGV4YW1wbGVzLCBhbmQgc29tZSBvZiBpdHMgZm9ybXVsYXMgbm9ybWFsaXplIGJ5IHRoZSBvcmlnaW5hbCBzYW1wbGUgYG5gLiBUaGUgYXJ0aWNsZSBpbnN0ZWFkIHVzZXMgbXV0dWFsbHkgZXhjbHVzaXZlIGNsYXNzaWZpY2F0aW9ucyBjb25kaXRpb25hbCBvbiB0aGUgY29ycmVzcG9uZGluZyBjbGVhbi1jb3JyZWN0IGJhc2VsaW5lLiBUaGVpciBmYXVsdC10b2xlcmFuY2UgLyBjcmFzaCBwZXJjZW50YWdlcyBhcmUgZGlmZmVyZW50IGVzdGltYW5kcyBhbmQgYXJlIGRlbGliZXJhdGVseSBub3Qgc2lsZW50bHkgc3Vic3RpdHV0ZWQgZm9yIGVhY2ggb3RoZXIuIFNlZSBbYGRhdGEvVEFCTEUxLm1kYF0oZGF0YS9UQUJMRTEubWQpIGZvciBleGFtcGxlcyBhbmQgZmllbGQtbGV2ZWwgZ3VpZGFuY2UuDQoNClRoaXMgcmVsZWFzZSBpbmNsdWRlcyB0aGUgKip1bmNoYW5nZWQgc291cmNlIHdvcmtib29rKiogYW5kIHNsaWRlLWRlcml2ZWQgKipzdW1tYXJ5IHRhYmxlcyoqLCBub3QgZXZlcnkgcmF3IHByb21wdCwgY29tcGxldGlvbiwgZXZhbHVhdGlvbiB0cmFjZSwgd2VpZ2h0LCBpbmplY3Rpb24gaW1wbGVtZW50YXRpb24sIG9yIGZ1bGwgcmVwcm9kdWN0aW9uIGhhcm5lc3MuIENlbGwtbGV2ZWwgZGVub21pbmF0b3JzIGFyZSBub3QgcmVwb3J0ZWQgYnkgdGhlIHByZXNlbnRhdGlvbi4gUm91bmRlZCB2YWx1ZXMgbWF5IG5vdCBzdW0gdG8gZXhhY3RseSAxMDAlLg0KDQpUaGUgdG9rZW4gdGFibGUncyBjbGVhbiB0b3RhbHMgZGlmZmVyIGZyb20gdGhlIHByaW1hcnkgcmVzdWx0cyB0YWJsZTogMiwxNzcgLyAyLDE0MCAvIDIsMTAwIC8gMiwxMDQgdmVyc3VzIDIsNDc4IC8gMiw0ODEgLyAyLDQ1NCAvIDIsNDQ4IGZvciBXOEE4IC8gQkYxNiAvIEdQVFEgLyBBV1EuIEl0cyBjb3VudHMgc2F0aXNmeSBgbl9mYXVsdF9vayArIG5fc2RjID0gbl9jbGVhbmAgYW5kIG9taXQgYSBjcmFzaCByb3cuIFRoZSB0d28gdGFibGVzIGFyZSBub3QgbWVyZ2VkIG9yIHJlY29uY2lsZWQgYnkgaW5mZXJlbmNlLg0KDQojIyBTY29wZSBhbmQgbGltaXRhdGlvbnMNCg0KRmluZGluZ3MgYXBwbHkgdG8gdGhpcyBtb2RlbCwgcHJlY2lzaW9uIHBhdGhzLCB2TExNIGNvbmZpZ3VyYXRpb24gYW5kIHNwZWNpZmljIHBvc3QtR0VNTSBCRjE2IHBlcnR1cmJhdGlvbiBtb2RlbC4gVGhlIHNvdXJjZSBkb2VzIG5vdCBzdXBwbHkgaGFyZHdhcmUgbW9kZWwsIENVREEvUHlUb3JjaCB2ZXJzaW9ucywgcXVhbnRpemF0aW9uIGNhbGlicmF0aW9uIHBhcmFtZXRlcnMsIHJlcGVhdGVkIHNlZWRzLCBjb25maWRlbmNlIGludGVydmFscyBvciBzaWduaWZpY2FuY2UgdGVzdHMuIE1vZGVsLXNwZWNpZmljIGNsZWFuIGJhc2VsaW5lcyBkaWZmZXI7IGNvbXBhcmlzb25zIGFyZSBkZXNjcmlwdGl2ZSwgbm90IGNhdXNhbC4gU2VlIHRoZSBkZXRhaWxlZCBbcHJvdmVuYW5jZSBhbmQgbGltaXRhdGlvbnNdKGRhdGEvUFJPVkVOQU5DRS5tZCkuDQoNClJlbGF0ZWQgd29yayByZWZlcmVuY2VkIGluIHRoZSBvcmlnaW5hbCBkZWNrOiBbVG9kZCBldCBhbC4sICpTdHVkeWluZyBTaWxlbnQgRGF0YSBDb3JydXB0aW9uIFNlbnNpdGl2aXR5IG9mIFByZWNpc2lvbiBSZWR1Y3Rpb24gVGVjaG5pcXVlcyBkdXJpbmcgRGVlcCBOZXVyYWwgTmV0d29yayBUcmFpbmluZyosIFNDMjYgRlRYUyB3b3Jrc2hvcF0oaHR0cHM6Ly9zYzI2LnN1cGVyY29tcHV0aW5nLm9yZy9wcm9jZWVkaW5ncy93b3Jrc2hvcHMvd29ya3Nob3BfcGFnZXMvd3NfZnR4czEwNi5odG1sKS4gVHJhaW5pbmcgZmluZGluZ3MgZG8gbm90IGRpcmVjdGx5IHRyYW5zZmVyIHRvIHRoaXMgTExNLWluZmVyZW5jZSBzZXR0aW5nLg0KDQojIyBQdWJsaWNhdGlvbiBhbmQgbG9jYWwgcHJldmlldw0KDQpUaGUgc2l0ZSB1c2VzIHBsYWluIEhUTUwsIENTUyBhbmQgSmF2YVNjcmlwdC4gTm8gYnVpbGQgc3RlcCwgZnJhbWV3b3JrLCBhbmFseXRpY3MsIGV4dGVybmFsIGZvbnRzIG9yIHRoaXJkLXBhcnR5IHNjcmlwdHMgYXJlIHJlcXVpcmVkLiBHaXRIdWIgUGFnZXMgc2VydmVzIHRoZSByZXBvc2l0b3J5IHJvb3QgZnJvbSBgbWFpbmAuIGAubm9qZWt5bGxgIGlzIGluY2x1ZGVkLg0KDQpUbyBwcmV2aWV3IGZyb20gYSBjaGVja291dDoNCg0KYGBgc2gNCnB5dGhvbiAtbSBodHRwLnNlcnZlciA4MDAwDQojIE9wZW4gaHR0cDovL2xvY2FsaG9zdDo4MDAwLw0KIyBDaGluZXNlOiBodHRwOi8vbG9jYWxob3N0OjgwMDAvP2xhbmc9emgNCmBgYA0KDQojIyBDaXRhdGlvbiBhbmQgYXV0aG9yDQoNCioqQER6eS1IVy1YRCoqICg8aHR0cHM6Ly9naXRodWIuY29tL0R6eS1IVy1YRD4pDQoNCmBgYGJpYnRleA0KQG1pc2N7ZHp5MjAyNmt2LA0KICBhdXRob3IgICAgICAgPSB7e0R6eS1IVy1YRH19LA0KICB0aXRsZSAgICAgICAgPSB7e0tWIFRlbnNvciBCaXQtRmxpcHMgaW4gUXVhbnRpemVkIExMTSBJbmZlcmVuY2U6DQogICAgICAgICAgICAgICAgICAgQSBTdHVkeSBvZiBLL1YgRmF1bHQgU2Vuc2l0aXZpdHkgQWNyb3NzIFByZWNpc2lvbiBQYXRoc319LA0KICB5ZWFyICAgICAgICAgPSB7MjAyNn0sDQogIHZlcnNpb24gICAgICA9IHsxLjEuMH0sDQogIGhvd3B1Ymxpc2hlZCA9IHtHaXRIdWIgcmVzZWFyY2ggbm90ZX0sDQogIHVybCAgICAgICAgICA9IHtodHRwczovL2dpdGh1Yi5jb20vRHp5LUhXLVhEL2t2LXRlbnNvci1pbmplY3Rpb259DQp9DQpgYGANCg0KQSByZXNlYXJjaCBub3RlLCBub3QgYSBwZWVyLXJldmlld2VkIHB1YmxpY2F0aW9uLg0K
+# KV Tensor Bit-Flips in Quantized LLM Inference
+
+> Silent data corruption, task-dependent failure modes, and the K/V asymmetry of post-GEMM fault injection.
+
+**Read the bilingual research post:** https://dzy-hw-xd.github.io/kv-tensor-injection/  
+**中文阅读：** https://dzy-hw-xd.github.io/kv-tensor-injection/?lang=zh
+**Download original Excel workbook:** [`data/table1.xlsx`](data/table1.xlsx) · [Field guide / 字段与口径说明](data/TABLE1.md)
+
+This is a curated academic presentation of the author's 24-slide study, including speaker notes—not a claim to release the raw experimental system. The post defaults to English and supports an instant Chinese toggle without external dependencies.
+
+| Main finding | W8A8 | BF16 | GPTQ-W4A16 | AWQ-W4A16 |
+|---|---:|---:|---:|---:|
+| Fault tolerant (%) | **65.8** | 51.2 | 50.1 | 49.7 |
+| Crashed (%) | 12.1 | 13.7 | 14.4 | 14.1 |
+| Silent data corruption (%) | **22.0** | 35.1 | 35.5 | 36.2 |
+
+Percentages are conditional on **each path's own clean-correct samples**. They are not calculated over all 4,205 prompts. The 13.1 percentage-point SDC gap against BF16 is descriptive; no statistical test is reported.
+
+![Outcome composition after fault injection](assets/figures/outcomes-en.svg)
+
+## Study design
+
+- **Base model:** Qwen2.5-7B-Instruct, 28 decoder layers; GQA (28 Q heads, 4 KV heads), hidden size 3584, dense SwiGLU MLP.
+- **Serving:** vLLM 0.8.4 V0, TP=1, eager execution, greedy decoding, temperature 0, maximum model length 2048.
+- **Paths:** BF16 / W8A8 / GPTQ-W4A16 / AWQ-W4A16.
+- **Evaluation:** GSM8K, MATH-500, MMLU, MMLU-Pro, IFEval, HumanEval, MBPP, BBH — 4,205 samples per path.
+- **Injection:** after the fused QKV GEMM returns to BF16, select the K/V submatrix and flip one bit (bit 14 or 13) in one element per run.
+- **Cells:** Layer 0 / 14 / 27 × K / V, balanced by rotation across samples. Random seed 2026; `random.Random(2026 + index × 1009)`. No NVBitFI.
+- **Classification:** `fault_ok` (still correct), `crashed` (observable failure), or `SDC` (no crash but the previously correct output becomes wrong).
+
+## Key observations
+
+1. W8A8 has the lowest pooled conditional SDC and highest fault tolerance in this configuration.
+2. The advantage is concentrated on K projection. At Layer 27, W8A8 reports 1.0% SDC after K injection but 31.9% after V injection.
+3. The W4A16 paths do not show a discernible robustness improvement relative to BF16 at this post-GEMM injection point. This experiment does **not** test packed-weight/storage faults.
+4. Code-generation failures occur mostly as visible crashes: HumanEval reports 36.4–54.8% crashes and 0.0% observed SDC; MBPP reports 32.7–54.7% crashes and 0.5–3.8% SDC.
+5. For the three paths with reported SDC token means, those means are approximately three times their clean means (371.1–392.4 vs 118.8–127.8 tokens). This is a candidate diagnostic feature, not a validated detector. AWQ SDC mean is missing.
+
+The source has an FP16/BF16 inconsistency in the narrative description of W4A16 activations. The post reports only its common BF16 runtime/Marlin BF16 HMMA/FP32 accumulation evidence and does not infer the unspecified activation precision.
+
+## Data and figures
+
+- **[Original `table1.xlsx` workbook](data/table1.xlsx)**: supplied source spreadsheet, copied byte-for-byte. Two sheets, 2,470 populated cells, 163 formulas and nine embedded images. See the [field guide, calculation-scope notes and SHA-256 integrity check](data/TABLE1.md). This workbook is not a normalized per-run event log.
+- [`data/table1-manifest.json`](data/table1-manifest.json): sheet inventory, formula count and source-file checksum.
+- [`data/benchmark-outcomes.csv`](data/benchmark-outcomes.csv): clean denominators and all three outcomes for each benchmark/path.
+- [`data/cell-outcomes.csv`](data/cell-outcomes.csv): 648 long-format rows, covering Overall and eight tasks × six cells × four paths × three metrics.
+- [`data/token-consumption.csv`](data/token-consumption.csv): token means and counts from the separately reported token analysis. The missing AWQ SDC value is deliberately empty.
+- [`data/PROVENANCE.md`](data/PROVENANCE.md): full provenance, definitions and caveats.
+- [`assets/figures/`](assets/figures/): seven accessible, editable English SVG figures, drawn directly from transcribed values.
+- [`slides/`](slides/): original source presentation and a PDF copy for convenient reading.
+- [`index.html`](index.html): the bilingual static GitHub Pages post.
+
+It is important not to conflate the source workbook with the presentation summary. The workbook's `A1` explicitly warns that some fault_ok / crashed classes include originally non-clean examples, and some of its formulas normalize by the original sample `n`. The article instead uses mutually exclusive classifications conditional on the corresponding clean-correct baseline. Their fault-tolerance / crash percentages are different estimands and are deliberately not silently substituted for each other. See [`data/TABLE1.md`](data/TABLE1.md) for examples and field-level guidance.
+
+This release includes the **unchanged source workbook** and slide-derived **summary tables**, not every raw prompt, completion, evaluation trace, weight, injection implementation, or full reproduction harness. Cell-level denominators are not reported by the presentation. Rounded values may not sum to exactly 100%.
+
+The token table's clean totals differ from the primary results table: 2,177 / 2,140 / 2,100 / 2,104 versus 2,478 / 2,481 / 2,454 / 2,448 for W8A8 / BF16 / GPTQ / AWQ. Its counts satisfy `n_fault_ok + n_sdc = n_clean` and omit a crash row. The two tables are not merged or reconciled by inference.
+
+## Scope and limitations
+
+Findings apply to this model, precision paths, vLLM configuration and specific post-GEMM BF16 perturbation model. The source does not supply hardware model, CUDA/PyTorch versions, quantization calibration parameters, repeated seeds, confidence intervals or significance tests. Model-specific clean baselines differ; comparisons are descriptive, not causal. See the detailed [provenance and limitations](data/PROVENANCE.md).
+
+Related work referenced in the original deck: [Todd et al., *Studying Silent Data Corruption Sensitivity of Precision Reduction Techniques during Deep Neural Network Training*, SC26 FTXS workshop](https://sc26.supercomputing.org/proceedings/workshops/workshop_pages/ws_ftxs106.html). Training findings do not directly transfer to this LLM-inference setting.
+
+## Publication and local preview
+
+The site uses plain HTML, CSS and JavaScript. No build step, framework, analytics, external fonts or third-party scripts are required. GitHub Pages serves the repository root from `main`. `.nojekyll` is included.
+
+To preview from a checkout:
+
+```sh
+python -m http.server 8000
+# Open http://localhost:8000/
+# Chinese: http://localhost:8000/?lang=zh
+```
+
+## Citation and author
+
+**@Dzy-HW-XD** (<https://github.com/Dzy-HW-XD>)
+
+```bibtex
+@misc{dzy2026kv,
+  author       = {{Dzy-HW-XD}},
+  title        = {{KV Tensor Bit-Flips in Quantized LLM Inference:
+                   A Study of K/V Fault Sensitivity Across Precision Paths}},
+  year         = {2026},
+  version      = {1.1.0},
+  howpublished = {GitHub research note},
+  url          = {https://github.com/Dzy-HW-XD/kv-tensor-injection}
+}
+```
+
+A research note, not a peer-reviewed publication.

@@ -1,1 +1,46 @@
-ew0KICAiZmlsZSI6ICJ0YWJsZTEueGxzeCIsDQogICJmb3JtYXQiOiAiRXhjZWwgT3BlbiBYTUwgV29ya2Jvb2ssIHVuY2hhbmdlZCBmcm9tIHN1cHBsaWVkIHNvdXJjZSIsDQogICJzaXplX2J5dGVzIjogMTY5NjQzNywNCiAgInNoYTI1NiI6ICIwZmNkNjM3NTY4ZTFhYmM4NjhhZGRjZmE2OWM5MmI2NDcyODRlZDYzODFjOTg2OGZkZjlhMzVkMmQzOTVmY2YzIiwNCiAgIndvcmtib29rX3Byb3BlcnRpZXMiOiB7DQogICAgImNyZWF0b3IiOiAiWml5dSBEdSBaaXl1ICjmnZzlrZDmmLEpIiwNCiAgICAibGFzdF9tb2RpZmllZF9ieSI6ICJWaWV3ZXIiDQogIH0sDQogICJ0b3RhbF9ub25lbXB0eV9jZWxscyI6IDI0NzAsDQogICJ0b3RhbF9mb3JtdWxhcyI6IDE2MywNCiAgInNoZWV0cyI6IFsNCiAgICB7DQogICAgICAibmFtZSI6ICJHRU1NIEtWIFRlbnNvcuazqOWFpSIsDQogICAgICAiZGltZW5zaW9ucyI6ICJBMTpCSDI1MSIsDQogICAgICAibWF4X3JvdyI6IDI1MSwNCiAgICAgICJtYXhfY29sdW1uIjogNjAsDQogICAgICAibm9uZW1wdHlfY2VsbHMiOiAyMDU3LA0KICAgICAgImZvcm11bGFfY2VsbHMiOiAxNjMsDQogICAgICAiZW1iZWRkZWRfaW1hZ2VzIjogOSwNCiAgICAgICJjb21tZW50cyI6IDAsDQogICAgICAiZXh0ZXJuYWxfaHlwZXJsaW5rcyI6IFtdLA0KICAgICAgInNoZWV0X3Byb3RlY3RlZCI6IGZhbHNlDQogICAgfSwNCiAgICB7DQogICAgICAibmFtZSI6ICJHUFUgTU1BIOivr+W3riIsDQogICAgICAiZGltZW5zaW9ucyI6ICJBMTpBQjM1IiwNCiAgICAgICJtYXhfcm93IjogMzUsDQogICAgICAibWF4X2NvbHVtbiI6IDI4LA0KICAgICAgIm5vbmVtcHR5X2NlbGxzIjogNDEzLA0KICAgICAgImZvcm11bGFfY2VsbHMiOiAwLA0KICAgICAgImVtYmVkZGVkX2ltYWdlcyI6IDAsDQogICAgICAiY29tbWVudHMiOiAwLA0KICAgICAgImV4dGVybmFsX2h5cGVybGlua3MiOiBbXSwNCiAgICAgICJzaGVldF9wcm90ZWN0ZWQiOiBmYWxzZQ0KICAgIH0NCiAgXSwNCiAgInNjb3BlX25vdGVzIjogWw0KICAgICJTdXBwbGllZCB3b3JrYm9vaywgbm90IGEgbm9ybWFsaXplZCBleHBvcnQgb2YgdGhlIHByZXNlbnRhdGlvbiBvciByYXcgcGVyLXJ1biBjb21wbGV0aW9ucy4iLA0KICAgICJSZWFkIEExIGJlZm9yZSBpbnRlcnByZXRpbmcgY291bnRzOiBzb21lIGNhdGVnb3JpZXMgaW5jbHVkZSBvcmlnaW5hbGx5IG5vbi1jbGVhbiBleGFtcGxlcy4iLA0KICAgICIxODQgdW51c2VkIHdvcmtib29rIGNvbHVtbnMgb3V0c2lkZSB0aGUgcG9wdWxhdGVkIHJhbmdlcyBhcmUgbm90IGluY2x1ZGVkIGluIHRoZSBDU1Ygc3VtbWFyaWVzLiIsDQogICAgIkZvcm11bGFzIGFuZCBlbWJlZGRlZCBpbWFnZXMgYXJlIHByZXNlcnZlZDsgbm8gcmVjYWxjdWxhdGlvbiBvZiBvcmlnaW5hbCBjZWxscyBpcyBpbXBsaWVkIGJ5IHRoaXMgcmVsZWFzZS4iLA0KICAgICJUaGUgc3VwcGxpZWQgd29ya2Jvb2sgY29udGFpbnMgYXV0aG9yIG1ldGFkYXRhIGFzIHdlbGwgYXMgbnVtZXJpY2FsIGFuZCB0ZXh0dWFsIHJlc2VhcmNoIHJlY29yZHMuIiwNCiAgICAiVGhlIENTViBzdW1tYXJpZXMgcHJldmlvdXNseSBwdWJsaXNoZWQgZnJvbSB0aGUgc2xpZGVzIHJlbWFpbiBzZXBhcmF0ZWx5IHNjb3BlZCBjb25kaXRpb25hbCBvdXRjb21lIHJhdGVzLiINCiAgXQ0KfQ==
+{
+  "file": "table1.xlsx",
+  "format": "Excel Open XML Workbook, unchanged from supplied source",
+  "size_bytes": 1696437,
+  "sha256": "0fcd637568e1abc868addcfa69c92b647284ed6381c9868fdf9a35d2d395fcf3",
+  "workbook_properties": {
+    "creator": "Ziyu Du Ziyu (杜子昱)",
+    "last_modified_by": "Viewer"
+  },
+  "total_nonempty_cells": 2470,
+  "total_formulas": 163,
+  "sheets": [
+    {
+      "name": "GEMM KV Tensor注入",
+      "dimensions": "A1:BH251",
+      "max_row": 251,
+      "max_column": 60,
+      "nonempty_cells": 2057,
+      "formula_cells": 163,
+      "embedded_images": 9,
+      "comments": 0,
+      "external_hyperlinks": [],
+      "sheet_protected": false
+    },
+    {
+      "name": "GPU MMA 误差",
+      "dimensions": "A1:AB35",
+      "max_row": 35,
+      "max_column": 28,
+      "nonempty_cells": 413,
+      "formula_cells": 0,
+      "embedded_images": 0,
+      "comments": 0,
+      "external_hyperlinks": [],
+      "sheet_protected": false
+    }
+  ],
+  "scope_notes": [
+    "Supplied workbook, not a normalized export of the presentation or raw per-run completions.",
+    "Read A1 before interpreting counts: some categories include originally non-clean examples.",
+    "184 unused workbook columns outside the populated ranges are not included in the CSV summaries.",
+    "Formulas and embedded images are preserved; no recalculation of original cells is implied by this release.",
+    "The supplied workbook contains author metadata as well as numerical and textual research records.",
+    "The CSV summaries previously published from the slides remain separately scoped conditional outcome rates."
+  ]
+}
