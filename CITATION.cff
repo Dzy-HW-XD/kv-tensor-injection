@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this research note or its summary figures, please cite it as below."
+title: "KV Tensor Bit-Flips in Quantized LLM Inference: A Study of K/V Fault Sensitivity Across Precision Paths"
+authors:
+  - name: "Dzy-HW-XD"
+type: report
+version: 1.0.0
+date-released: '2026-12-08'
+repository-code: 'https://github.com/Dzy-HW-XD/kv-tensor-injection'
+url: 'https://dzy-hw-xd.github.io/kv-tensor-injection/'
+keywords:
+  - silent-data-corruption
+  - fault-injection
+  - LLM-inference
+  - model-quantization
+  - KV-tensor
+  - GPU-reliability
