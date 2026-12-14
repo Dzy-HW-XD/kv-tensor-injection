@@ -2,7 +2,7 @@
   'use strict';
   const title = {
     en: 'KV Tensor Bit-Flips in Quantized LLM Inference',
-    zh: '量化大模型推理中的 KV 张量比特翻转',
+    zh: '量化语言模型的单比特扰动与推理鲁棒性',
   };
   // Keep immutable, independent templates. A language switch never reads a
   // section's translated DOM as its next source, and prior locale/storage
@@ -35,7 +35,7 @@
     document.title = title[lang];
     const description = document.querySelector('meta[name="description"]');
     description.content = lang === 'zh'
-      ? '在 Qwen2.5-7B-Instruct 上对比 BF16、W8A8、GPTQ-W4A16 与 AWQ-W4A16 的 K/V 张量比特注入实验，分析静默数据损坏、崩溃和容错。'
+      ? '以 Qwen2.5-7B-Instruct 为对象，在统一单比特注入下比较不同量化路径的静默数据损坏、显式失败与容错表现，并拆解 K / V 投影与层位差异。'
       : 'A study of silent data corruption after K/V tensor bit-flip injection in Qwen2.5-7B-Instruct across BF16, W8A8, GPTQ-W4A16 and AWQ-W4A16.';
     ['en', 'zh'].forEach((id) => {
       const pressed = id === lang ? 'true' : 'false';
