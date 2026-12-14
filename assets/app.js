@@ -11,10 +11,12 @@
     [...document.querySelectorAll('[data-section]')].map((element, index) => {
       const key = element.dataset.section || `section-${index}`;
       element.dataset.section = key;
-      return [key, element.innerHTML];
+      const curated = window.ARTICLE_EN_MINIMAL?.[key];
+      return [key, typeof curated === 'string' ? curated : element.innerHTML];
     })
   );
   const sections = [...document.querySelectorAll('[data-section]')];
+  const curatedEnglishTemplates = window.ARTICLE_EN_MINIMAL || originalSectionTemplates;
   function setLanguage(language) {
     const lang = language === 'zh' ? 'zh' : 'en';
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
@@ -27,7 +29,7 @@
     sections.forEach((element) => {
       const template = lang === 'zh'
         ? window.ARTICLE_ZH?.[element.dataset.section]
-        : originalSectionTemplates[element.dataset.section];
+        : curatedEnglishTemplates[element.dataset.section];
       if (typeof template === 'string') element.innerHTML = template;
     });
     document.title = title[lang];
