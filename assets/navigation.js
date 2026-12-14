@@ -27,13 +27,17 @@
   download.dataset.zh = '原始工作簿 · XLSX';
   download.textContent = download.dataset.en;
   nav.append(download);
-  const navigationLinks = [...document.querySelectorAll('a[href^="#"]')]
+  let navigationLinks = [...document.querySelectorAll('a[href^="#"]')]
     .filter((link) => sectionIds.includes(link.getAttribute('href').slice(1)));
   function restoreTableSemanticsAfterTranslation() {
     document.querySelectorAll('.table-wrap th:not([scope])').forEach((header) => {
       header.scope = header.closest('thead') ? 'col' : 'row';
     });
   }
+  document.querySelectorAll('.navigator').forEach((node) => node.remove());
+  document.querySelectorAll('.article-body, .wide-figure, .additional-figures').forEach((node) => {
+    node.style.removeProperty('grid-row');
+  });
   document.querySelectorAll('.language-switch button').forEach((button) => {
     button.addEventListener('click', (event) => {
       requestNavigationLanguage();
@@ -65,7 +69,11 @@
     aside.dataset.enLabel = 'Article sections';
     aside.dataset.zhLabel = '文章章节';
     aside.append(navClone);
-    section.append(aside);
+    // Navigation is auxiliary to the reading column, never a grid row.
+    // Keep exactly one menu outside article sections to avoid stretching short ones.
+    if (!document.querySelector('main > .reading-navigation')) {
+      aside.remove();
+    }
   }
   function requestNavigationLanguage() {
     document.querySelectorAll('.navigator a[data-en][data-zh]').forEach((link) => {

@@ -1,0 +1,197 @@
+@charset "UTF-8";
+/* Readable Chinese academic presentation with calm, intentional whitespace. */
+:root {
+  --reading-column: 43rem;
+  --figure-column: 50rem;
+  --reader-font: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+html { scroll-padding-top:5rem; }
+body { font-family:Arial,"Microsoft YaHei",sans-serif; background:#fcfdf9; color:#203537; }
+.hero { padding-top:3.75rem; padding-bottom:3.25rem; }
+.hero .eyebrow { font-size:.75rem; letter-spacing:.06em; font-weight:500; }
+.hero .dek { color:#415e64;font-size:1.25rem;line-height:1.8;margin-bottom:2rem; }
+.hero .byline { font-size:.875rem;margin-bottom:2rem; }
+.thread-diagram,.compact-design-line { font-size:.875rem;letter-spacing:normal;line-height:1.8;color:#526d67; }
+.thread-diagram::before { display:none; }
+.thread-step,.thread-step strong { letter-spacing:0;font-weight:400; }
+.thread-step strong { font-size:1rem; }
+.thread-step::after { margin-left:1rem;color:#a7b5a9; }
+.key-numbers { border-top-color:var(--line); padding-top:1.5rem; }
+.key-numbers strong { font-size:2.35rem; }
+.key-numbers span { font-size:.875rem;line-height:1.6; }
+.article-section { padding:3rem 0; }
+@supports (zoom:1) {
+  @media (max-width:640px) {
+    .wide-figure>a { overflow-x:auto; }
+  }
+  .wide-figure > figcaption { text-wrap:pretty; }
+}
+@media (min-width:1100px) {
+  .article-section { align-items:start; }
+  .article-section>.navigator { position:relative;min-height:0;overflow:hidden;padding-top:.375rem; }
+  .article-section>.navigator .paper-nav-title {font-size:.65rem;margin-bottom:.75rem;}
+  .article-section>.navigator .nav-download {display:none;}
+  .article-section>.navigator .paper-nav a {font-size:.75rem;line-height:1.6;padding:.35rem 0; }
+  #results>.wide-figure {margin-top:1.75rem;}
+}
+.section-label > span:last-child { font-size:.875rem;letter-spacing:.015em;color:#4d6760; }
+.section-label > span:first-child { font-size:1.25rem; }
+.article-body { font-size:1rem;line-height:1.95;max-width:43rem; }
+.article-body p { line-height:1.85;letter-spacing:0; }
+.article-body h2 { line-height:1.45;letter-spacing:-.03em;font-size:2.5rem;margin-bottom:1rem;text-wrap:balance; }
+.article-body h3 { line-height:1.5;font-size:1.55rem;letter-spacing:-.025em; }
+.article-body .study-design { display:grid;gap:1.25rem;margin:2rem 0;padding:1.75rem 0; border-top:1px solid #cdd7ce;border-bottom:1px solid #cdd7ce; }
+.study-design>div{display:grid;grid-template-columns:4rem 1fr;column-gap:1rem;align-items:baseline;}
+.study-design span { color:#68796c;font-size:.875rem; }
+.study-design strong { color:#193f37;font-weight:500;line-height:1.7; }
+.article-body .brief-note { font-size:1rem;line-height:1.85; color:#536a64; }
+.article-body details { margin-top:1.75rem;border-top:1px solid #d9e1d7;padding-top:.5rem; }
+.article-body details summary { min-height:2.6rem;display:flex;align-items:center;font-size:.875rem;color:#345e51;font-weight:500; }
+.article-body details > p { font-size:.9375rem;color:#4d6962;line-height:1.85; }
+.article-body .wide-figure { margin-top:2.5rem; }
+.wide-figure figcaption,.additional-figures figcaption { font-size:1rem;line-height:1.8; color:#455f5b;max-width:43rem; }
+.article-body .additional-figures { margin-top:3rem;padding-top:.5rem; }
+.additional-figures figure { margin:2rem 0; }
+.additional-figures > summary { font-size:.95rem;min-height:2.8rem;font-weight:500; }
+.article-body .main-workbook-link { font-family:Arial,"Microsoft YaHei",sans-serif; }
+.article-body .main-workbook-link>strong { font-size:2rem; }
+.main-workbook-link>span:first-child { font-size:1rem; }
+.row-downloads a,[data-section="data"] .source-download { font-size:.9375rem; line-height:1.75; }
+.additional-figures[open]>summary { display:none; }
+.additional-figures[open] { border:0;padding:0; }
+#results > .article-body[data-section="task-results"] { margin-top:4.5rem; }
+.headline-card { padding:2rem 2.5rem; }
+.headline-card .eyebrow { font-size:.75rem;letter-spacing:.1em; }
+.headline-card p,.headline-card .muted { font-size:1rem;line-height:1.75; }
+.headline-card .headline-value { line-height:1.05;margin-bottom:.8rem; }
+.headline-pair { display:flex;flex-wrap:wrap;gap:1rem; }
+.conclusion-panel { padding:2.25rem 0;max-width:43rem; }
+.conclusion-panel h2 { font-size:2.65rem;line-height:1.45;margin-bottom:1.4rem; }
+.conclusion-eyebrow { font-size:.875rem;text-transform:none;letter-spacing:.05em;margin-bottom:1rem; }
+.conclusion-lead { font-size:1.3rem !important;line-height:1.85 !important; }
+.conclusion-panel p:last-child { font-size:1rem;line-height:1.8;color:#506851; }
+.browser-values { max-width:43rem; }
+#method .article-body { max-width:43rem; }
+.wide-figure>a { border-color:#d4ded2; }
+.additional-figures img { border:1px solid #d4ded2; }
+.dialog-header h2 { font-size:1.5rem;line-height:1.4;font-family:Arial,"Microsoft YaHei",sans-serif; }
+.dialog-header p { font-size:.875rem; }
+.dialog-footer { font-size:.875rem; }
+
+/* Chinese text uses native character wrapping, not condensed English styling. */
+html[lang="zh-CN"] body { font-family:Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;line-height:1.95; }
+html[lang="zh-CN"] h1,html[lang="zh-CN"] h2,html[lang="zh-CN"] h3 { font-family:Arial,"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif; }
+html[lang="zh-CN"] .hero h1 { font-size:clamp(2.75rem,5.8vw,4.1rem);font-weight:600;line-height:1.48;letter-spacing:-.05em;max-width:60rem; }
+html[lang="zh-CN"] .hero h1 br { display:none; }
+html[lang="zh-CN"] .hero h1 em { display:block;font-style:normal;color:var(--accent);line-height:1.55; }
+html[lang="zh-CN"] .hero .dek { font-size:1.25rem;line-height:1.9;max-width:46rem; }
+html[lang="zh-CN"] .hero .eyebrow { letter-spacing:.04em; }
+html[lang="zh-CN"] .lead-body h2 { font-size:2.5rem;letter-spacing:-.035em;line-height:1.48; }
+html[lang="zh-CN"] .lead-body p { margin:0;font-size:1.25rem;line-height:1.85; }
+html[lang="zh-CN"] .article-body h2 { font-size:2.35rem;line-height:1.5;letter-spacing:-.035em; }
+html[lang="zh-CN"] .article-body h3 { font-size:1.5rem;letter-spacing:-.015em;line-height:1.6; }
+html[lang="zh-CN"] .article-body p { text-align:justify; text-align-last:left; }
+html[lang="zh-CN"] .conclusion-panel h2 { line-height:1.5;font-size:2.5rem; }
+html[lang="zh-CN"] .conclusion-panel p { font-size:1.125rem;line-height:1.85; }
+html[lang="zh-CN"] .conclusion-lead { font-size:1.3rem !important; }
+html[lang="zh-CN"] .byline>div { line-height:1.8; }
+html[lang="zh-CN"] .main-workbook-link>strong { font-family:Georgia,sans-serif; }
+html[lang="zh-CN"] .paper-nav a { font-size:.875rem;line-height:1.75; }
+html[lang="zh-CN"] .navigator { line-height:1.85; }
+html[lang="zh-CN"] .mobile-contents summary { font-size:.9375rem; }
+
+/* The principal figures get room for reading their axes and data labels. */
+@media (min-width: 1100px) {
+  main {max-width:1280px;}
+  .hero {max-width:69rem;}
+  .article-section {grid-template-columns:5.5rem minmax(0,var(--reading-column)) 10rem;column-gap:3.75rem;row-gap:0;justify-content:center;}
+  .article-section>.article-body h2 {font-size:2.35rem;}
+  .article-section>.article-body {max-width:var(--reading-column);}
+  .article-section>.wide-figure {grid-column:1 / -1; width:min(var(--figure-column),100%);margin-left:auto;margin-right:auto;margin-top:2.75rem;}
+  .article-section>.additional-figures {grid-column:2 / 3; width:100%; }
+  #results>.article-body {max-width:42rem;}
+  #method > .article-body > .study-design {margin-top:2.5rem;}
+  .navigator {top:2.25rem;font-size:.8rem;}
+  .paper-nav-title {font-size:.7rem;letter-spacing:.12em;}
+  .paper-nav a {font-size:.8rem;}
+  .hero .key-numbers {gap:4rem;}
+  .hero .thread-diagram {font-size:.875rem; }
+}
+@media (min-width:1420px) { .article-section {column-gap:4rem;} }
+@media (max-width:1099px) {
+  .hero h1 {max-width:87%;}
+  .article-section {padding:3.5rem 0;}
+  .article-section>.article-body {max-width:48rem;}
+  .article-body h2 {font-size:2.25rem;}
+  .navigator {display:none;}
+  .wide-figure {margin-top:2rem;}
+}
+@media (max-width:768px) {
+  .hero {padding-top:3rem;}
+  .hero .eyebrow {font-size:.75rem;}
+  .hero .dek {font-size:1.125rem;}
+  .hero .thread-diagram {font-size:1rem;line-height:1.8;}
+  .thread-step::after {margin-left:.65rem;}
+  .hero .thread-step strong {font-size:1rem;}
+  .article-body h2, html[lang="zh-CN"] .article-body h2 {font-size:2rem;line-height:1.5;}
+  .article-body h3 {font-size:1.375rem;}
+  .wide-figure {margin-right:-.15rem;margin-left:-.15rem;}
+  .wide-figure figcaption,.additional-figures figcaption {font-size:.9375rem;line-height:1.8;}
+  .wide-figure > a {overflow-x:auto;overflow-y:hidden;}
+  .wide-figure img,.additional-figures img {width:100%;min-width:0;max-width:100%; }
+  .additional-figures {margin-top:2.5rem;}
+  .additional-figures img {max-width:100%;min-width:0;}
+  .study-design>div {grid-template-columns:3.25rem 1fr;gap:.9rem; }
+  .headline-card {padding:2rem;}
+  .headline-comparison>strong {font-size:3.25rem;}
+  .conclusion-panel h2,html[lang="zh-CN"] .conclusion-panel h2 {font-size:2.15rem;line-height:1.5;}
+}
+@media (max-width:640px) {
+  .hero {padding-top:2.5rem;}
+  .hero .eyebrow {font-size:.6875rem;}
+  .hero .dek {font-size:1.0625rem;line-height:1.85;}
+  .hero .byline {font-size:.8125rem;}
+  html[lang="zh-CN"] .hero h1 {font-size:2.2rem;line-height:1.45;letter-spacing:-.065em;max-width:100%;}
+  html[lang="zh-CN"] .hero .dek {font-size:1.0625rem; }
+  .thread-diagram {line-height:1.75;}
+  .key-numbers {grid-template-columns:repeat(2,1fr);row-gap:1.5rem;}
+  .key-numbers strong {font-size:2.25rem;}
+  .article-section {padding:3rem 0;}
+  .section-label {margin-bottom:1.5rem;}
+  .section-label>span:last-child {font-size:.875rem;}
+  .lead-body h2,html[lang="zh-CN"] .lead-body h2 {font-size:1.85rem;line-height:1.5;}
+  html[lang="zh-CN"] .lead-body p {font-size:1.125rem;line-height:1.95;}
+  .headline-card {padding:1.75rem;}
+  .headline-card .eyebrow {font-size:.6875rem;}
+  .headline-value {font-size:4.5rem;}
+  .headline-card .muted {font-size:.9375rem;}
+  .article-body p,.article-body .brief-note {line-height:1.9;}
+  .article-body h2 {font-size:1.95rem; }
+  html[lang="zh-CN"] .article-body h3 {font-size:1.5rem;line-height:1.6;}
+  .wide-figure {margin:2rem -.5rem 0;}
+  .wide-figure img {width:72rem;max-width:none;height:41rem;object-fit:contain;object-position:0 50%;}
+  .wide-figure>a {border-left:0;border-right:0;scrollbar-width:thin;}
+  .wide-figure>a::before {content:"← 横 动 查 看图 表 →"; position:sticky;left:0;display:block;width:100%; height:2.5rem;padding:.7rem .8rem;background:#edf2e9;color:#3e6254;font-size:.7rem;letter-spacing:.1em;z-index:2;}
+  .additional-figures img {width:100%;max-width:100%;height:auto;}
+  .wide-figure figcaption,.additional-figures figcaption {padding-right:.5rem;padding-left:.5rem;font-size:.875rem;line-height:1.85;}
+  .additional-figures {position:relative;}
+  .additional-figures>summary{display:flex;font-size:.875rem}
+  .additional-figures[open]>summary{display:none}
+  .wide-figure > a::after {display:none;}
+  #results>.article-body[data-section="task-results"]{margin-top:3.5rem}
+  #localization>.article-body[data-section="cell-detail"]{margin-top:2rem;}
+  .conclusion-panel h2,html[lang="zh-CN"] .conclusion-panel h2{font-size:2.05rem;}
+  .conclusion-lead,html[lang="zh-CN"] .conclusion-lead {font-size:1.2rem !important;}
+  .dialog-header h2 {font-size:1.125rem;}
+  .figure-dialog img {max-width:calc(100vw - 3.5rem); }
+}
+@media (max-width:359px) {
+  .hero h1 {font-size:2.5rem;}
+  html[lang="zh-CN"] .hero h1 {font-size:2rem;}
+}
+@media print {
+  .wide-figure img {width:100%;max-width:100%;height:auto;}
+  .wide-figure>a::before {content:none;}
+  html[lang="zh-CN"] .hero h1,html[lang="zh-CN"] .conclusion-panel h2 {font-size:28pt;}
+  .hero .thread-diagram{font-size:10pt;}
+}
