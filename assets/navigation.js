@@ -1,7 +1,7 @@
 /* Progressive enhancement for article navigation and charts. Content remains static HTML. */
 (() => {
   'use strict';
-  const sectionIds = ['abstract', 'method', 'results', 'localization', 'tokens', 'limitations', 'data'];
+  const sectionIds = ['abstract', 'method', 'results', 'localization', 'tokens', 'limitations', 'data', 'cite'];
   const articleSections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
   const navigationTemplate = document.createElement('nav');
   navigationTemplate.className = 'paper-nav';
